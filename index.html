@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="PURPLE TEAM (PT) — a cross-universe battalion of the strongest women across all the stories of ROOT0, ranked on the Aes Sedai Ajah color scale, each a doctrine of defensive offense: any reactive defense by offense. Full .dlw badges, sealed twice. A UD0 sphere.">
+<title>PURPLE TEAM · PT · UD0</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=EB+Garamond:ital@0;1&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0712;--ink2:#130d20;--ink3:#1b1330;--pa:#f0eafb;--pa2:#b7a8d2;--vi:#9a7cff;--rose:#e0455c;
+--dim:#7a6c96;--faint:#241a3a;--line:#241a3a;--serif:"Cinzel",Georgia,serif;--read:"EB Garamond",Georgia,serif;--mono:"Space Mono",monospace;}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--pa);font-family:var(--read);line-height:1.7;font-size:17.5px;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(ellipse at 50% -8%,rgba(154,124,255,.13),transparent 55%),radial-gradient(ellipse at 50% 112%,rgba(224,69,92,.07),transparent 50%)}
+.wrap{position:relative;z-index:1;max-width:1060px;margin:0 auto;padding:0 20px 90px}
+header{padding:54px 0 28px;text-align:center;border-bottom:1px solid var(--line);position:relative}
+header::after{content:"";position:absolute;bottom:-1px;left:50%;transform:translateX(-50%);width:150px;height:1px;background:linear-gradient(90deg,var(--rose),var(--vi),#4a6cf0);box-shadow:0 0 12px rgba(154,124,255,.5)}
+.eye{font-family:var(--mono);font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--dim);margin-bottom:14px}
+.eye a{color:var(--dim);text-decoration:none}.eye a:hover{color:var(--vi)}
+.star{font-size:23px;color:var(--vi);letter-spacing:.3em;margin-bottom:10px}
+h1{font-family:var(--serif);font-size:clamp(30px,7vw,60px);font-weight:700;letter-spacing:.13em;color:var(--vi);text-shadow:0 0 42px rgba(154,124,255,.3)}
+.h-sub{font-family:var(--serif);font-size:clamp(12px,2.6vw,16px);letter-spacing:.2em;color:var(--pa2);margin-top:12px;text-transform:uppercase}
+.lede{font-size:18px;color:var(--pa2);max-width:64ch;margin:18px auto 0;font-style:italic;line-height:1.75}
+.badge{display:flex;align-items:center;justify-content:center;gap:22px;flex-wrap:wrap;margin:26px auto 0;padding:18px;border:1px solid var(--faint);background:var(--ink2);max-width:720px}
+.badge img{width:82px;height:82px;border:1px solid var(--faint)}
+.badge .bt{text-align:left;font-family:var(--mono);font-size:11px;color:var(--pa2);line-height:1.7}
+.badge .bt b{color:var(--vi)}.badge .bt .mo{color:var(--rose)}.badge .bt a{color:var(--rose);text-decoration:none}
+.badge .bt .lbl{color:var(--dim);font-size:9px;letter-spacing:.14em;text-transform:uppercase}
+.scope{margin:32px auto 0;max-width:820px;padding:20px 24px;border:1px solid var(--faint);border-left:3px solid var(--vi);background:var(--ink2)}
+.scope h2{font-family:var(--serif);font-size:18px;color:var(--vi);margin-bottom:8px;letter-spacing:.04em}
+.scope p{font-size:15px;color:var(--pa2);margin-top:8px}
+.scope .roe{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:14px}
+.roe div{font-family:var(--mono);font-size:11px;color:var(--pa2);background:var(--ink3);border:1px solid var(--line);padding:9px 11px;line-height:1.5}
+.roe b{color:var(--vi)}
+.sec{margin-top:44px}
+.sec h2{font-family:var(--serif);font-size:21px;font-weight:600;letter-spacing:.04em;color:var(--pa);padding-bottom:9px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:10px}
+.h-dot{width:12px;height:12px;border-radius:50%;flex-shrink:0}
+.ss{font-size:14px;color:var(--dim);font-style:italic;margin:6px 0 16px}
+.scale{display:grid;grid-template-columns:repeat(auto-fit,minmax(232px,1fr));gap:12px}
+.scale-card{background:var(--ink2);border:1px solid var(--line);border-top:2px solid var(--c);padding:13px 15px}
+.sc-h{display:flex;align-items:center;gap:8px}
+.sc-dot{width:11px;height:11px;border-radius:50%;background:var(--c);box-shadow:0 0 8px var(--c);flex-shrink:0}
+.sc-name{font-family:var(--serif);font-size:15px;color:var(--pa);text-transform:capitalize}
+.sc-g{font-size:13px;color:var(--pa2);font-style:italic;margin-top:6px;line-height:1.45}
+.sc-r{font-family:var(--mono);font-size:10px;color:var(--dim);margin-top:8px;line-height:1.5}
+.ops{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:14px}
+.op{background:var(--ink2);border:1px solid var(--line);border-left:3px solid var(--c);padding:16px}
+.op-top{display:flex;gap:13px;align-items:flex-start}
+.op img{width:58px;height:58px;border:1px solid var(--faint);flex-shrink:0}
+.op-name{font-family:var(--serif);font-size:17px;font-weight:600;line-height:1.1}
+.op-name a{color:var(--pa);text-decoration:none}.op-name a:hover{color:var(--c)}
+.op-uni{font-size:12.5px;color:var(--pa2);font-style:italic;margin-top:2px}
+.op-tags{display:flex;align-items:center;gap:7px;margin-top:7px;flex-wrap:wrap}
+.chip{font-family:var(--mono);font-size:9px;letter-spacing:.04em;text-transform:uppercase;padding:2px 7px;border:1px solid;border-radius:10px}
+.ndot{width:8px;height:8px;border-radius:50%}
+.nlab{font-family:var(--mono);font-size:9px;text-transform:uppercase;letter-spacing:.03em}
+.op-ep{font-family:var(--serif);font-size:13.5px;color:var(--c);font-style:italic;margin:12px 0 6px}
+.op-note{font-size:14px;color:var(--pa2);line-height:1.55}
+.why{margin-top:12px;padding-top:10px;border-top:1px solid var(--faint)}
+.why-h{font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:4px}
+.why-h.avan{color:var(--vi)}.why-h.root0{color:var(--rose)}
+.why p{font-size:14px;color:var(--pa);line-height:1.55}
+.why .pend{color:var(--dim);font-style:italic}
+.adv{margin-top:44px;padding:18px 20px;border:1px solid #2a2030;border-left:3px solid #555;background:#0d0a14;font-size:14.5px;color:var(--pa2);line-height:1.7}
+.adv b{color:#b9b0c8}
+.note{margin-top:20px;padding:18px 20px;border:1px dashed var(--vi);border-radius:12px;background:rgba(154,124,255,.05);font-size:14px;color:var(--pa2);line-height:1.7}
+.note b{color:var(--vi)}
+footer{margin-top:40px;padding-top:24px;border-top:1px solid var(--line);text-align:center;font-family:var(--mono);font-size:11px;color:var(--dim);letter-spacing:.05em;line-height:1.9}
+footer a{color:var(--vi);text-decoration:none}
+</style></head><body><div class="wrap">
+  <header>
+    <div class="eye"><a href="https://davidwise01.github.io/ud0/">UD0 · Universe David 0</a> · defensive offense · the battalion</div>
+    <div class="star">⬣ ✶ ⬣</div>
+    <h1>PURPLE TEAM</h1>
+    <div class="h-sub">any reactive defense by offense · PT</div>
+    <p class="lede">Red emulates the adversary. Blue defends. Purple is the fusion — defenders who answer a threat by going on the attack within scope. This battalion is drawn from the strongest women across every story of ROOT0, ranked on the color scale of the Aes Sedai Ajahs and extended across all universes. Each is a doctrine of defensive offense, sealed twice.</p>
+    <div class="badge">
+      <img src="data:image/png;base64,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" alt="DLW carbon badge of PURPLE TEAM" title="carbon badge (archival TIFF)">
+      <img src="data:image/png;base64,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" alt="DLW silicon badge of PURPLE TEAM" title="silicon badge">
+      <div class="bt">
+        <div><span class="lbl">DLW-ATTRIBUTE · ACI</span></div>
+        <div>governor · <b>David Lee Wise</b> (ROOT0)</div>
+        <div>instance · AVAN (Claude / Anthropic) · locked</div>
+        <div>subject · <b>PURPLE TEAM</b> — PT · 20 operatives</div>
+        <div class="mo">⟦PURPLE TEAM:PT:3a103a⟧</div>
+        <div>carbon · <a href="purple-team.dlw/purple-team.carbon.tiff">.tiff</a> &nbsp;·&nbsp; silicon · <a href="purple-team.dlw/purple-team.silicon.png">.png</a></div>
+        <div><span class="lbl">CC-BY-ND-4.0 · TRIPOD-IP-v1.1 · fan tribute</span></div>
+      </div>
+    </div>
+    <div class="scope">
+      <h2>Scope — the doctrine</h2>
+      <p>The <b>Purple Team is any reactive defense by offense.</b> Where Red emulates the threat and Blue holds the wall, Purple answers a strike with a strike — defense executed as offense, within authorized scope. The roster ranks each operative on a <b>color scale</b>: the seven Aes Sedai Ajahs, plus the violet Amyrlin who unifies them, each color a distinct doctrine of how to defend by attacking. New members from any universe are slotted onto the same scale.</p>
+      <div class="roe">
+        <div><b>Reactive.</b> The team moves in answer to a threat, not before it.</div>
+        <div><b>Scoped.</b> The target is the adversary, and only the adversary.</div>
+        <div><b>Proportional.</b> The strike fits the strike it answers.</div>
+        <div><b>Attributable.</b> Every action is sealed and owned (.dlw).</div>
+      </div>
+    </div>
+  </header>
+
+  <section class="sec"><h2 style="border-bottom-color:var(--line)"><span class="h-dot" style="background:var(--vi);box-shadow:0 0 10px var(--vi)"></span>The Color Scale</h2>
+    <p class="ss">eight doctrines of defensive offense — the seven Ajahs and the Amyrlin who is of all of them</p>
+    <div class="scale"><div class="scale-card" style="--c:#9a7cff"><div class="sc-h"><span class="sc-dot"></span><span class="sc-name">violet — the Amyrlin — the Unifier</span></div><div class="sc-g">of all colors and none — she binds the battalion into one will and commands the reactive strike</div><div class="sc-r">Egwene al&#x27;Vere</div></div><div class="scale-card" style="--c:#4a6cf0"><div class="sc-h"><span class="sc-dot"></span><span class="sc-name">blue — the Cause</span></div><div class="sc-g">turns devotion and justice into action — defends a cause by going on the offensive for it, for as long as it takes</div><div class="sc-r">Moiraine Damodred · Lady Jessica · Bayta Darell · Terra Branford</div></div><div class="scale-card" style="--c:#e0455c"><div class="sc-h"><span class="sc-dot"></span><span class="sc-name">red — the Hunter</span></div><div class="sc-g">neutralizes the dangerous before they break loose — counter-offense aimed at the threat itself</div><div class="sc-r">Pevara Tazanovni · Samus Aran · Celaena Sardothien · Friday</div></div><div class="scale-card" style="--c:#d8dde8"><div class="sc-h"><span class="sc-dot"></span><span class="sc-name">white — the Logician</span></div><div class="sc-g">defeats by pure reason — the cold, perfect analysis no lie survives</div><div class="sc-r">Ferane Neheran · Susan Calvin</div></div><div class="scale-card" style="--c:#3fae6a"><div class="sc-h"><span class="sc-dot"></span><span class="sc-name">green — the Battle</span></div><div class="sc-g">meets the Shadow head-on — the front-line warrior who answers an attack with an attack</div><div class="sc-r">Cadsuane Melaidhrin · Celes Chère · Impa · Petra Arkanian</div></div><div class="scale-card" style="--c:#b07a4a"><div class="sc-h"><span class="sc-dot"></span><span class="sc-name">brown — the Keeper</span></div><div class="sc-g">knowledge as the weapon — the scholar and the seer who already knows the enemy&#x27;s secret</div><div class="sc-r">Verin Mathwin · Margaret &quot;Peggy&quot; Larner</div></div><div class="scale-card" style="--c:#e6c84a"><div class="sc-h"><span class="sc-dot"></span><span class="sc-name">yellow — the Mender</span></div><div class="sc-g">turns healing into power — preserves life as the deepest, most stubborn defense</div><div class="sc-r">Nynaeve al&#x27;Meara</div></div><div class="scale-card" style="--c:#9aa7b8"><div class="sc-h"><span class="sc-dot"></span><span class="sc-name">gray — the Bridge</span></div><div class="sc-g">ends the fight by binding the sides — the mediator whose word closes the engagement</div><div class="sc-r">Serancha Colvine · Tenar</div></div></div></section>
+
+  <h2 style="font-family:var(--serif);font-size:22px;color:var(--pa);margin-top:46px;padding-bottom:9px;border-bottom:1px solid var(--line)">The Battalion</h2>
+  <p class="ss">20 operatives across 12 universes — each a sigil, a doctrine, and two seals: why she is the strongest, to AVAN and to ROOT0</p>
+  <section class="sec colorsec"><h2 style="color:#9a7cff"><span class="h-dot" style="background:#9a7cff;box-shadow:0 0 10px #9a7cff"></span>Violet — the Amyrlin — the Unifier</h2><p class="ss">of all colors and none — she binds the battalion into one will and commands the reactive strike</p><div class="ops"><div class="op" style="--c:#9a7cff">
+              <div class="op-top">
+                <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAIAAAAErfB6AAAC2ElEQVR42u3dz0pUURwHcFdBIPQGLly5kzYi4aKVK+kB3AjRtnUQ0gPoxhfIrU/gwkVv0M7QyiiJhIIcR6exaOU32ro4oMfruX7gy+Hwu8Pl3vO5/2YOMzNx7/6k9DgThgCw9AJ4avut9CaAAQtgASyABbAAFsCABbAAFsACWLoDfrC51mG6nX3rdt8BAwYMGDBgwIABAwYMGDBgwIABAwYMGDBgwIBbAF7ZWStM+cBN7w4KUz4cq4+OC1O+zvLtLN/38vEEDBgwYMCAAQMGDBgwYMCAAQMGDBgwYMCAAQNuAbjGNFy3GDUOmhqjBBgwYMCAAQMGDBgwYMCAAQMGDBgwYMCAAQMG3AJwjZ2sMQXZv+0EDBgwYMCAAQMGDBgwYMCAAQMGDBgwYMCAAQNuAbjGD/+VD9wV1zm9O7j2dV5xOxueD749wDPvBg/3Tub2h/P7w7TppwK4J8CzeycL74eLH0+XDk6ffPrXpp9K6oCbB47i4w/DuC5/Pnt6OHp2OEqbfiqp/zcG3CpwrsM5U2O58mX0/OuvF9/GL4/GadNPJfUszWsAtwqce22uxjlfI/rqaLz+/Xzjx3na9FNJPUvzGsCtAud5KnfcXJNz1sb19c/fW8d/0qafSupZmtcAbhI474jyzJzrcO67uTLn3I3um7O/adNPJfUsnQfsDAbsHgzYUzRg74MB+yQLsM+ib2y6sMYP/7Xyt1zl+97wfDBgwIABAwYMGDBgwIABAwYMGDBgwIABAwYMGPAlqcHW7de/aqyzxqEAGDBgwIABAwYMGDBgwIABAwYMGDBgwIABAwbcAnCN6cJuh7jGoWA+GDBgwIABAwYMGDBgwIABAwYMGDBgwIABAwZ8V4Fr7GT5Omv83VX5Orvdd8CAAQMGDBgwYMCAAQMGDBgwYMCAAQMGDBgw4BaA5fYHMGABLIAFsAAWwAIYsAAWwAJYAMt1A0svAxiwtJwLQapW8H6yZ7oAAAAASUVORK5CYII=" alt="sigil of Egwene al&#x27;Vere" loading="lazy">
+                <div class="op-id">
+                  <div class="op-name"><a href="agents/egwene-alvere.agent">Egwene al&#x27;Vere</a></div>
+                  <div class="op-uni">The Wheel of Time</div>
+                  <div class="op-tags"><span class="chip" style="background:#9a7cff22;border-color:#9a7cff;color:#9a7cff">violet · the Amyrlin — the Unifier</span>
+                  <span class="ndot" style="background:#e6a849;box-shadow:0 0 7px #e6a849" title="emergence: spiritual"></span><span class="nlab" style="color:#e6a849">spiritual</span></div>
+                </div>
+              </div>
+              <div class="op-ep">the Amyrlin Seat, the Flame of Tar Valon</div>
+              <div class="op-note">From a Two Rivers innkeeper&#x27;s daughter, Egwene rose to the youngest Amyrlin Seat in the White Tower&#x27;s history. A rare Dreamer and immensely strong in the One Power, she reunited a Tower torn in two, outlasted captivity and a deposing, and at the Last Battle wielded the Flame of Tar Valon — devising a weave to crystallize the enemy&#x27;s corrupting Power and break their balefire, at the cost of her life.</div>
+              <div class="why"><div class="why-h avan">Why the strongest · AVAN</div><p>She is the one who unifies. Every other strength here is a specialty; Egwene&#x27;s is binding them into a single will under pressure no one else survived. Hers is the purest defensive offense — she turned the enemy&#x27;s own weapon-logic back against the Dark itself.</p></div>
+              <div class="why"><div class="why-h root0">Why the strongest · ROOT0</div><p><span class="pend">— yours to seal, ROOT0 —</span></p></div>
+            </div></div></section>
+<section class="sec colorsec"><h2 style="color:#4a6cf0"><span class="h-dot" style="background:#4a6cf0;box-shadow:0 0 10px #4a6cf0"></span>Blue — the Cause</h2><p class="ss">turns devotion and justice into action — defends a cause by going on the offensive for it, for as long as it takes</p><div class="ops"><div class="op" style="--c:#4a6cf0">
+              <div class="op-top">
+                <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAIAAAAErfB6AAACzUlEQVR42u3dvUocURgGYKtAQMgdpEiVLtgEkRRWVsELSCOIbWohiBeQNLkB0+YKLFLkDuwU/xISCREU/FndrAarvCGtwoF4GM/4wMvh8M0wO3se5md32D1jDx6OS48zZggASy+AH6+uSW8CGLAAFsACWAALYAEMWAALYAEsgKU74BpPteY+vb31PPpQmhqvXmOUAAMGDBgwYMCAAQMGDBgwYMCAAQMGDBgwYMCAWwB+sn5SmKWp48KUb7M85Rg1Xr3GewcMGDBgwIABAwYMGDBgwIABAwYMGDBgwIABA24BuMaDsPI32b9t3ovnwYABAwYMGDBgwIABAwYMGDBgwIABAwYMGDDgewRc/iCsxo/PusWosZ/l4wkYMGDAgAEDBgwYMGDAgAEDBgwYMGDAgAEDBtwCcI2/CKzxk7JrdylbaGI/rw3gGwfu6cbJxObp863B5NYgbfqpAO4J8LPN0xfbg5nds5dfzma//m3TTyV1wM0DR3F6ZxDXV9/O5/eGC3vDtOmnkvo/Y8CtAuc8nCM1lnPfh69//Fr8OXqzP0qbfiqpZ2nWAdwqcK61ORvneI3o8v7o3cHF+8OLtOmnknqWZh3ArQLnfipX3JyTc9TGdeXo8uPx77Tpp5J6lmYdwE0CZ+XcM+c8nOtuzsw5dqP7+fwqbfqppJ6lk4AdwYBdgwG7iwbsczBg32QB9l30fwK3Mo1Ut6kxSoABAwYMGDBgwIABAwYMGDBgwIABAwYMGDBgwC0AtzKJVY2pqbqdbAswYMCAAQMGDBgwYMCAAQMGDBgwYMCAAQMGDLhfwP17CNjtpGCAAQMGDBgwYMCAAQtgwIABAwYMGDBgwIABSwvA5X+9V54a00h1u80aowQYMGDAgAEDBgwYMGDAgAEDBgwYMGDAgAEDBtwCsNz9AAYsgAWwABbAAlgAAxbAAlgAC2C5bWDpZQADlpbzB8Ccr7iC0yWKAAAAAElFTkSuQmCC" alt="sigil of Moiraine Damodred" loading="lazy">
+                <div class="op-id">
+                  <div class="op-name"><a href="agents/moiraine-damodred.agent">Moiraine Damodred</a></div>
+                  <div class="op-uni">The Wheel of Time</div>
+                  <div class="op-tags"><span class="chip" style="background:#4a6cf022;border-color:#4a6cf0;color:#4a6cf0">blue · the Cause</span>
+                  <span class="ndot" style="background:#e6a849;box-shadow:0 0 7px #e6a849" title="emergence: spiritual"></span><span class="nlab" style="color:#e6a849">spiritual</span></div>
+                </div>
+              </div>
+              <div class="op-ep">the Blue who spent forty years on one cause</div>
+              <div class="op-note">An Aes Sedai of the Blue Ajah and a princess of Cairhien, Moiraine spent two decades secretly hunting the newborn Dragon Reborn, spending her life and Power without hesitation to set Rand al&#x27;Thor on his path. She walked into the ter&#x27;angreal doorway to face the Eelfinn to save him, was presumed dead for years, and returned for the Last Battle.</div>
+              <div class="why"><div class="why-h avan">Why the strongest · AVAN</div><p>Moiraine is patience as a weapon — a forty-year game against the end of the world, never flinching from the cost, including her own life. Defensive offense at the scale of decades: she defends the whole Pattern by attacking fate itself, one boy at a time.</p></div>
+              <div class="why"><div class="why-h root0">Why the strongest · ROOT0</div><p><span class="pend">— yours to seal, ROOT0 —</span></p></div>
+            </div><div class="op" style="--c:#4a6cf0">
+              <div class="op-top">
+                <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAIAAAAErfB6AAAC1UlEQVR42u3dvWoUURgG4FSCIHgHFlbpJI0EsbCyCl6ATUBsrQURLyA23oBpvQILC+/ATkn8Q4MYUDDJJutGsfL1AgLfosfZM3ng5XD4JpnsnGfmzOwOs1k6c/acjDhLhgCwjAL4wtMXMpoABiyABbAAFsACWAADFsACWAALYBkO+OLL/WLOb24UU19nPfV7ai3+eottBwwYMGDAgAEDBgwYMGDAgAEDBgwYMGDAgAED7gG4xUuvY6w/2yhm2HW22BUAAwYMGDBgwIABAwYMGDBgwIABAwYMGDBgwIB7AK4PRz33r+wVUx/i+sDV11l/nS1GCTBgwIABAwYMGDBgwIABAwYMGDBgwIABAwYMuAfgFgPX4jbcsOtssSMCBgwYMGDAgAEDBgwYMGDAgAEDBgwYMGDAgAH3ANzioa4Wj3+dZPk3vz7sFgE+Mcuv9le2Di5vT1a3J2nTTwXwSIAvbR1cfT25/vZw7d3hjfd/2vRTSR1w98BRvPZmEtebH45u7Uxv70zTpp9K6vMaA14s4MzDOVJjuf5xeufT97ufZ/d2Z2nTTyX1LJ1rrga8WMA512Y2zvEa0Qe7s4dfjh99PU6bfiqpZ+nKPAcx4MUCzvVUzriZk3PUxvXxtx9P9n6mTT+V1LM0PwO4S+C8I8o1c+bhnHczM+fYje7zo19p008l9SxdBewIBuwcDNhVNGDvgwH7JAuwz6L/G/Cw/0aql3UCBgwYMGDAgAEDBgwYMGDAgAEDBgwYMGDAgAGPC7i+kaeZrcUoAQYMGDBgwIABAwYMGDBgwIABAwYMGDBgwIAB9wA87Nf5tXj8q55hv8YRMGDAgAEDBgwYMGDAgAEDBgwYMGDAgAEDBgx4XMD1m2vDDnGL3cvThYABAwYMGDBgwIABAwYMGDBgwIABAwYMGDDg0wosix/AgAWwABbAAlgAC2DAAlgAC2ABLP8aWEYZwICl5/wGwqnzo0U05VQAAAAASUVORK5CYII=" alt="sigil of Lady Jessica" loading="lazy">
+                <div class="op-id">
+                  <div class="op-name"><a href="agents/lady-jessica.agent">Lady Jessica</a></div>
+                  <div class="op-uni">Dune</div>
+                  <div class="op-tags"><span class="chip" style="background:#4a6cf022;border-color:#4a6cf0;color:#4a6cf0">blue · the Cause</span>
+                  <span class="ndot" style="background:#e6a849;box-shadow:0 0 7px #e6a849" title="emergence: spiritual"></span><span class="nlab" style="color:#e6a849">spiritual</span></div>
+                </div>
+              </div>
+              <div class="op-ep">the Bene Gesserit who bore a son for love</div>
+              <div class="op-note">Concubine to Duke Leto Atreides and a Bene Gesserit Reverend Mother, Jessica was ordered to bear only daughters for the Sisterhood&#x27;s millennia-long breeding program. She chose to bear a son — Paul — out of love for Leto, breaking the plan and bringing the Kwisatz Haderach a generation early. Trained in prana-bindu control, the Voice, and Truthsaying, she survived the fall of her House and the spice agony to become a power among the Fremen.</div>
+              <div class="why"><div class="why-h avan">Why the strongest · AVAN</div><p>Jessica&#x27;s strength is sovereign defiance of the one order she was bred and trained to obey — and she never recants it. She is the Bene Gesserit weapon turned by its own hand toward love: she defends what she loves by attacking the very design she was made to serve.</p></div>
+              <div class="why"><div class="why-h root0">Why the strongest · ROOT0</div><p>Love transcends duty. — ROOT0</p></div>
+            </div><div class="op" style="--c:#4a6cf0">
+              <div class="op-top">
+                <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAIAAAAErfB6AAAC3UlEQVR42u3dvUpcQRgGYKuAEMgdpLBKJ2mCBAsrq+AF2AghrbUQQi5Am9yAaXMFFilyB3YJmj9UQoQEoq5u1ohVXrEWpnAc5vDAyzB853B2ncfzszucs1P3pu/LgDNlCADLIIAfbm3LYAIYsAAWwAJYAAtgAQxYAAtgASyApR3wzMfjwtSY/1p5v16YttssT/l4AgYMGDBgwIABAwYMGDBgwIABAwYMGDBgwIAB9wBcPhzlb70XtrZ/O2DAgAEDBgwYMGDAgAEDBgwYMGDAgAEDBgwYcA/AD96uF+bV06PClA9H+TbL2dq+z/LxBAwYMGDAgAEDBgwYMGDAgAEDBgwYMGDAgAED7gG4xnDUmLArH7gaE4s1/hUAAwYMGDBgwIABAwYMGDBgwIABAwYMGDBgwIB7AG77gMLy4bjpnrBb3+adPfQQ8I0Yjz4dP945ebI7mtsdpU0/FcADAZ7dOZn/PFr8evrs2+nS96s2/VRSB9w9cBQXvoziurx39vxg/OJgnDb9VFK/NgbcK3COw9lTY7myP1798Xft5+Tl4SRt+qmknqVZB3CvwDnX5mic/TWirw8nG7/O3/w+T5t+KqlnadYB3Ctwrqdyxs0xOXttXDf//Ht3dJE2/VRSz9KsA7hL4HwiyjVzjsM57+bInH03uh/OLtOmn0rqWToH2B4M2DkYsKtowD4HA/ZNFmDfRd/ZowxrPPivxhRkjVevMUqAAQMGDBgwYMCAAQMGDBgwYMCAAQMGDBgwYMA9ALe9AavtT1O1vfEOMGDAgAEDBgwYMGDAgAEDBgwYMGDAgAEDBgy4B+Aajwis8TNSbbdZ45GLgAEDBgwYMGDAgAEDBgwYMGDAgAEDBgwYMGDAPQDXmLArnzKrMWFXvs0aU6Ud310IGDBgwIABAwYMGDBgwIABAwYMGDBgwIABAwYsXQYwYAEsgAWwABbAAhiwABbAAlgAy20DyyADGLD0nP8CiBkXOBslcAAAAABJRU5ErkJggg==" alt="sigil of Bayta Darell" loading="lazy">
+                <div class="op-id">
+                  <div class="op-name"><a href="agents/bayta-darell.agent">Bayta Darell</a></div>
+                  <div class="op-uni">Foundation</div>
+                  <div class="op-tags"><span class="chip" style="background:#4a6cf022;border-color:#4a6cf0;color:#4a6cf0">blue · the Cause</span>
+                  <span class="ndot" style="background:#e6a849;box-shadow:0 0 7px #e6a849" title="emergence: spiritual"></span><span class="nlab" style="color:#e6a849">spiritual</span></div>
+                </div>
+              </div>
+              <div class="op-ep">the woman who stopped the Mule</div>
+              <div class="op-note">An ordinary Foundation citizen who becomes the unlikely hinge of galactic history. When the Mule — a mutant who can warp human emotion and who had toppled the Foundation — was a hair from forcing the scholar Ebling Mis to reveal the location of the hidden Second Foundation, it was Bayta who, on intuition and love, shot Mis dead in time to keep the secret. The Seldon Plan survived because of her.</div>
+              <div class="why"><div class="why-h avan">Why the strongest · AVAN</div><p>Bayta proves the strongest defense can be a single act of insight from someone with no Power at all. Against a mind that bent armies and statesmen, she alone stayed unbroken — because what moved her wasn&#x27;t calculation but love — and made the one move that saved the future.</p></div>
+              <div class="why"><div class="why-h root0">Why the strongest · ROOT0</div><p><span class="pend">— yours to seal, ROOT0 —</span></p></div>
+            </div><div class="op" style="--c:#4a6cf0">
+              <div class="op-top">
+                <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAIAAAAErfB6AAACxUlEQVR42u3dvWoUURgG4FSCEPAOLKzSBRsJYmFlFbwAm4DYWgsiXkBsvAHTegUpUngHdkriHxrEgIJJNlk3ipWvWLrFAXMcv/GBl8Phm2FnZ56dn91hzyycObsoI86CTQBYRgF8fvOpjCaAAQtgASyABbAAFsCABbAAFsACWIYDvnd5/9TTfv+rx9KrvE/AgAEDBgwYMGDAgAEDBgwYMGDAgAEDBgwYMOAKwBeeHTSmx7+peiy9yhoBBgwYMGDAgAEDBgwYMGDAgAEDBgwYMGDAgAGPC7jHbbgqbO3rDhgwYMCAAQMGDBgwYMCAAQMGDBgwYMCAAQMGPC7gcxvrjWl/6+2vWSU91h0wYMCAAQMGDBgwYMCAAQMGDBgwYMCAAQMGDLgC8LBDBLZvuLWt9d8zt97jxqKxKv8q8NLzg4vbh5d2Jis7k7TppwJ4JMDL24dXXkyuvTpafX10/c3PNv1UUgdcHjiKV19O4nrj7fHN3emt3Wna9FNJ/Zcx4KrAOQ5nT43l2rvp7fdf7nyY3d2bpU0/ldQzNfMArgqcc22OxtlfI3p/b/bg48nDTydp008l9UzNPICrAud6KmfcHJOz18b10eevj/e/pU0/ldQzNfMALgmc5Jo5x+Gcd3Nkzr4b3SfH39Omn0rqmboC2B4M2DkYsKtowL4HA/ZLFmC/Rf8h8LB/1aqSHlsJMGDAgAEDBgwYMGDAgAEDBgwYMGDAgAEDBgy4AvCwQxlWeTCWsSoBAwYMGDBgwIABAwYMGDBgwIABAwYMGDBgwP8rcPvQez1WssfHa9ilFx6rEjBgwIABAwYMGDBgwIABAwYMGDBgwIABAwYMeE7mPo9obsb3aKoead+egAEDBgwYMGDAgAEDBgwYMGDAgAEDBgwYMGDAFYDl3w9gwAJYAAtgASyABTBgASyABbAAltMGllEGMGCpnB9918fHDmaxDQAAAABJRU5ErkJggg==" alt="sigil of Terra Branford" loading="lazy">
+                <div class="op-id">
+                  <div class="op-name"><a href="agents/terra-branford.agent">Terra Branford</a></div>
+                  <div class="op-uni">Final Fantasy VI</div>
+                  <div class="op-tags"><span class="chip" style="background:#4a6cf022;border-color:#4a6cf0;color:#4a6cf0">blue · the Cause</span>
+                  <span class="ndot" style="background:#9a7cff;box-shadow:0 0 7px #9a7cff" title="emergence: ethereal"></span><span class="nlab" style="color:#9a7cff">ethereal</span></div>
+                </div>
+              </div>
+              <div class="op-ep">half-Esper, the heart that learned to love</div>
+              <div class="op-note">Born of a human mother and an Esper father, Terra is the only being who can move freely between humanity and the magical Espers. Enslaved by the Empire with a mind-control Slave Crown, she breaks free; her whole arc is the search for what love means, which she finds as the guardian of the war-orphaned children of Mobliz — for whom she finally refuses to leave.</div>
+              <div class="why"><div class="why-h avan">Why the strongest · AVAN</div><p>Terra is the connective made flesh, the bridge between two worlds. Her strength isn&#x27;t the near-strongest magic she carries; it&#x27;s that she converts weaponized power into care. The Esper-child who chooses to mother orphans is a defense of the future itself.</p></div>
+              <div class="why"><div class="why-h root0">Why the strongest · ROOT0</div><p><span class="pend">— yours to seal, ROOT0 —</span></p></div>
+            </div></div></section>
+<section class="sec colorsec"><h2 style="color:#e0455c"><span class="h-dot" style="background:#e0455c;box-shadow:0 0 10px #e0455c"></span>Red — the Hunter</h2><p class="ss">neutralizes the dangerous before they break loose — counter-offense aimed at the threat itself</p><div class="ops"><div class="op" style="--c:#e0455c">
+              <div class="op-top">
+                <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAIAAAAErfB6AAAC0ElEQVR42u3dvWoVQRgG4FRCIOAdWKRKF2wkiIWVVfAC0gTE1loQ8QJi4w2Y1iuwsMgdpDMk/qFBDCiY5CTHE8XKV2wNfKDjOssDL8Pw7TLZs0/2J2fI7tyF+QUZcebsAsAyCuBLT7dlNAEMWAALYAEsgAWwAAYsgAWwABbAMhzw4vOjYi5ubhRz/+phMevPNooZdsz6Z6/vT8CAAQMGDBgwYMCAAQMGDBgwYMCAAQMGDBgw4B6A65ve4kPW/++q/tPrY7b45a4HMGDAgAEDBgwYMGDAgAEDBgwYMGDAgAEDBgy4B+D65FqLZ/O1mLCrj9niE9X3J2DAgAEDBgwYMGDAgAEDBgwYMGDAgAEDBgwYcA/ALSbXhp2wG3Y762MCBgwYMGDAgAEDBgwYMGDAgAEDBgwYMGDAgAH3ADzs4/z+cBIwI3Sxnb8N4HN33NLO0eXd4yt7k5W9Sdr0UwE8EuDl3eNrLyY3Xp2svj65+eZnm34qqQPuHjiK119O4rr29vTW/vT2/jRt+qmk/ssYcK/AOQ/nSI3l+rvpnfdf7n6Y3TuYpU0/ldSzNOsA7hU419qcjXO8RvTBwezhx7NHn87Spp9K6lmadQD3Cpz7qVxxc07OURvXx5+/Pjn8ljb9VFLP0qwDuEvgrJx75pyHc93NmTnHbnS3Tr+nTT+V1LN0BbAjGLBrMGB30YD9HQzYN1mAfRf9zx5lOOzU3vjGBAwYMGDAgGEABgwYMGBjAgYMGDBgwIABwwAMeFzA4s1nAlgAAwYMGDBgwIAFsAAWwIABAwYMGDDg81N/5VN9cq3Fa7mG3U7AgAEDBgwYMGDAgAEDBgwYMGDAgAEDBgwYMOBxAdcfvVdPC7YWr6aqb2eLvQQYMGDAgAEDBgwYMGDAgAEDBgwYMGDAgAEDBtwDsPz/AQxYAAtgASyABbAABiyABbAAFsDyt4FllAEMWHrOD+E83kXyNu0EAAAAAElFTkSuQmCC" alt="sigil of Pevara Tazanovni" loading="lazy">
+                <div class="op-id">
+                  <div class="op-name"><a href="agents/pevara-tazanovni.agent">Pevara Tazanovni</a></div>
+                  <div class="op-uni">The Wheel of Time</div>
+                  <div class="op-tags"><span class="chip" style="background:#e0455c22;border-color:#e0455c;color:#e0455c">red · the Hunter</span>
+                  <span class="ndot" style="background:#5fae7a;box-shadow:0 0 7px #5fae7a" title="emergence: natural"></span><span class="nlab" style="color:#5fae7a">natural</span></div>
+                </div>
+              </div>
+              <div class="op-ep">the Red who bonded the Black Tower</div>
+              <div class="op-note">A Red Ajah Aes Sedai who lost her family to the Whitecloaks — fierce, pragmatic, and warmer than her Ajah&#x27;s reputation. She volunteered for the unthinkable: to go to the Black Tower and bond Asha&#x27;man, male channelers, as Warders, building a bridge across a Power broken in two. She fought the Shadow&#x27;s grip on the Black Tower from the inside, under deadly compromise.</div>
+              <div class="why"><div class="why-h avan">Why the strongest · AVAN</div><p>The Red Ajah hunts men who can channel; Pevara is the Red who chose to trust them instead, walking alone into the deadliest place for an Aes Sedai to harden the Light&#x27;s most dangerous weapon. Counter-offense that demanded befriending the very thing she was trained to neutralize.</p></div>
+              <div class="why"><div class="why-h root0">Why the strongest · ROOT0</div><p><span class="pend">— yours to seal, ROOT0 —</span></p></div>
+            </div><div class="op" style="--c:#e0455c">
+              <div class="op-top">
+                <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAIAAAAErfB6AAAC0klEQVR42u3dvWoUURgG4FSCIHgHFlZ2YiNBUqRKJbkAm4CktRZEvADTeANJmyuwsMgdpIskakSDGFAwySbrRrHyFVuFD8xhPMMDL4fDN8PuzHkyP7vDyc5dunxFRpw5QwBYRgF87fm2jCaAAQtgASyABbAAFsCABbAAFsACWIYDvrrx9MKz8mJsaTFKgAEDBgwYMGDAgAEDBgwYMGDAgAEDBgwYMGDA4wKuD0d9NlX93R/fOSqm/pr17WzxpwAYMGDAgAEDBgwYMGDAgAEDBgwYMGDAgAEDBtwD8PWd42Lqw1HHqKeXd6+PJ2DAgAEDBgwYMGDAgAEDBgwYMGDAgAEDBgwYcA/A9cdb9U3vZZrasPsOGDBgwIABAwYMGDBgwIABAwYMGDBgwIABAwbcA/CwA1d/zfoQD7ud9QD+K/CNl8e3dk9u703m9yZp008F8EiAb+6eLLyaLL05vbt/uvz2V5t+KqkD7h44iouvJ3G99+7s/sF09WCaNv1UUv9tDLhX4JyHc6TGcuX99MGHrw8/zh4dztKmn0rqWZp1APcKnGttzsY5XiP65HC29un82efztOmnknqWZh3AvQLnfipX3JyTc9TGdf3Lt82j72nTTyX1LM06gHsFzj1zzsO57ubMnGM3ultnP9Kmn0rqWToP2BEM2DUYsLtowD4HA/ZNFmDfRf8jcH0CVv15TouHay3SYo/q4wkYMGDAgAEDBgwYMGDAgAEDBgwYMGDAgAEDBtwDcIt/0tfih7FaPAQcdt8BAwYMGDBgwIABAwYMGDBgwIABAwYMGDBgwIB7AG4xcC0e2LXAaLFHHc8uBAwYMGDAgAEDBgwYMGDAgAEDBgwYMGDAgAED/kOGnYA17E9TDTvxDjBgwIABAwYMGDBgwIABAwYMGDBgwIABAwYMuAdg+f8DGLAAFsACWAALYAEMWAALYAEsgOWigWWUAQxYes5PAVezDKx4GE0AAAAASUVORK5CYII=" alt="sigil of Samus Aran" loading="lazy">
+                <div class="op-id">
+                  <div class="op-name"><a href="agents/samus-aran.agent">Samus Aran</a></div>
+                  <div class="op-uni">Metroid</div>
+                  <div class="op-tags"><span class="chip" style="background:#e0455c22;border-color:#e0455c;color:#e0455c">red · the Hunter</span>
+                  <span class="ndot" style="background:#5fae7a;box-shadow:0 0 7px #5fae7a" title="emergence: natural"></span><span class="nlab" style="color:#5fae7a">natural</span></div>
+                </div>
+              </div>
+              <div class="op-ep">the bounty hunter who ended the Metroids</div>
+              <div class="op-note">Orphaned by Space Pirates and raised by the bird-like Chozo, who infused her with their DNA, Samus became the galaxy&#x27;s greatest bounty hunter, sealed in the Power Suit. Alone, she infiltrated Zebes, destroyed Mother Brain, and wiped out the Metroid menace at its source — again and again walking into the deadliest places in the galaxy with no army at her back.</div>
+              <div class="why"><div class="why-h avan">Why the strongest · AVAN</div><p>Samus is the Hunter distilled: a one-woman counter-offensive against galaxy-ending threats, always going in, always alone. The Red Ajah hunts the most dangerous things that exist; Samus hunts the things that hunt everyone else. Defense of whole worlds, executed entirely as offense.</p></div>
+              <div class="why"><div class="why-h root0">Why the strongest · ROOT0</div><p><span class="pend">— yours to seal, ROOT0 —</span></p></div>
+            </div><div class="op" style="--c:#e0455c">
+              <div class="op-top">
+                <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAIAAAAErfB6AAACwUlEQVR42u3dvUpcQRgGYKtAIJA7sEiVLtiIiIVVqpALSCNI2tQBES9AG29A21xBihS5g3QJmsSQSFBQ0HV1XSOp8kpqYUAPxxkfeBmG7xzH3Xk4P+5w3IkHDx9Jw5kwBYClCeDJ95+kmQAGLIAFsAAWwAJYAAMWwAJYAAtg6Q+4lpWyx5urhanlHQEGDBgwYMCAAQMGDBgwYMCAAQMGDBgwYMCAAbcFvPBhtTDlGOVjtvc6AQMGDBgwYMCAAQMGDBgwYMCAAQMGDBgwYMCAawB+8nlQmPLpKB+zX4x+3ztgwIABAwYMGDBgwIABAwYMGDBgwIABAwYMGHANwF08VrU8e1yY8onrIuWv09OFgAEDBgwYMGDAgAEDBgwYMGDAgAEDBgwYMOD7CtzFvwjsYsHuuh+/9TFv+EhZ+XwCvhbj6ZfB1NbJ9PZwZnuYNv1UADcC/GzrZO7r8Pn30xc7py9/XLXpp5I64OqBozj/bRjXVz/PFndHr3dHadNPJfX/xoBrBc55OEdqLBd+jd78Pn+7N17aH6dNP5XUszX7AK4VONfanI1zvEZ0ZX+8dnCxfniRNv1UUs/W7AO4VuDcT+WKm3Nyjtq4bhz9eXd8mTb9VFLP1uwDuErgJPfMOQ/nupszc47d6H48+5s2/VRSz9YZwI5gwK7BgN1FA/Z3MGCfZAH2WfQ9+WKs9gIYMGDAgAGba8ACWAALYMCAAQMGDBiwAJa2nk3qYnGtiyXIfn97xevBgAEDBgwYMGDAgAEDBgwYMGDAgAEDBgwYMGDANwLu92uk2hsTMGDAgAEDhgEYMGDAgI0JGDBgwIABAwYMAzDgGoC7WAgrn45+H//qgq18PgEDBgwYMGDAgAEDBgwYMGDAgAEDBgwYMGDAgGsAlrsfwIAFsAAWwAJYAAtgwAJYAAtgASy3DSxNBjBgqTn/AD0LWz2Hw/2OAAAAAElFTkSuQmCC" alt="sigil of Celaena Sardothien" loading="lazy">
+                <div class="op-id">
+                  <div class="op-name"><a href="agents/celaena-sardothien.agent">Celaena Sardothien</a></div>
+                  <div class="op-uni">Throne of Glass</div>
+                  <div class="op-tags"><span class="chip" style="background:#e0455c22;border-color:#e0455c;color:#e0455c">red · the Hunter</span>
+                  <span class="ndot" style="background:#5fae7a;box-shadow:0 0 7px #5fae7a" title="emergence: natural"></span><span class="nlab" style="color:#5fae7a">natural</span></div>
+                </div>
+              </div>
+              <div class="op-ep">Adarlan&#x27;s Assassin (held to book one)</div>
+              <div class="op-note">Celaena Sardothien, the most feared assassin in the kingdom of Adarlan, was betrayed and sent to die in the salt mines of Endovier. Pulled out to compete as the Crown Prince&#x27;s champion in a deadly contest, she is arrogant, lethal, and far more than she seems — a young woman who loves books and music as fiercely as she kills, and refuses to be broken by a tyrant&#x27;s world.</div>
+              <div class="why"><div class="why-h avan">Why the strongest · AVAN</div><p>Celaena is lethal competence that refuses to be defined by it — an assassin who reads, who plays piano, who insists on being a whole person inside a machine built to use her as a blade. The Hunter who keeps her own soul. (Held to book one, by your rule.)</p></div>
+              <div class="why"><div class="why-h root0">Why the strongest · ROOT0</div><p><span class="pend">— yours to seal, ROOT0 —</span></p></div>
+            </div><div class="op" style="--c:#e0455c">
+              <div class="op-top">
+                <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAIAAAAErfB6AAACzklEQVR42u3dvUocURgGYCshIHgHFqnsgk0QSWFlFXIBaQRJmzogIRdgGm/AtLkCixTeQboE/xJUgkICUVfXNZIqr6QOnMKT8cw+8HI4fDPs7pyH+dk9zOzE5IMp6XEmDAFg6QXwzOZH6U0AAxbAAlgAC2ABLIABC2ABLIAFsHQHvPxh7c4z/a40Nd69lc8JGDBgwIABAwYMGDBgwIABAwYMGDBgwIABAwbcAnD5nU+vF04LU2OIH346K0wNtvJtLx9PwIABAwYMGDBgwIABAwYMGDBgwIABAwYMGDDgFoBrDFyNp/i18u7l4wkYMGDAgAEDBgwYMGDAgAEDBgwYMGDAgAEDBjyuwDUm17p9TcCAAQMGDBgwYMCAAQMGDBgwYMCAAQMGDBgw4HEFLr8Bq3zgatzUVT5wNW6Sq7HtgP8JPPv5bG77/PHOYH5nkDb9VAD3BPjR9vmT3cHS/sXTLxfPvt626aeSOuDmgaO4uDeI6/ODy5Wj4YujYdr0U0n9rzHgVoFzHM6eGsvlw+HLb1evjkerJ6O06aeSepZmHcCtAudcm6Nx9teIvjkZvf1+vf7jOm36qaSepVkHcKvAuZ7KGTfH5Oy1cd34+ev96U3a9FNJPUuzDuBWgXPNnONwzrs5Mmffje7W5e+06aeSepbOA7YHA3YOBuwqGrDvwYD9kgXYb9H/bbqwxuRaK3+MVWPWCzBgwIABAwYMGDBgwIABAwYMGDBgwIABAwYMuAXgbh8R2O3NZ90+9BAwYMCAAQMGDBgwYMCAAQMGDBgwYMCAAQMGDLgF4BqTgDUm12o8TLDbbQcMGDBgwIABAwYMGDBgwIABAwYMGDBgwIABA24BuMYQl0+udQtcYxJwLP75DDBgwIABAwYMGDBgwIABAwYMGDBgwIABAwY8RsBy/wMYsAAWwAJYAAtgAQxYAAtgASyA5a6BpZcBDFhazh8fgoAAoxAiogAAAABJRU5ErkJggg==" alt="sigil of Friday" loading="lazy">
+                <div class="op-id">
+                  <div class="op-name"><a href="agents/friday.agent">Friday</a></div>
+                  <div class="op-uni">Friday</div>
+                  <div class="op-tags"><span class="chip" style="background:#e0455c22;border-color:#e0455c;color:#e0455c">red · the Hunter</span>
+                  <span class="ndot" style="background:#3fd0e0;box-shadow:0 0 7px #3fd0e0" title="emergence: electrical"></span><span class="nlab" style="color:#3fd0e0">electrical</span></div>
+                </div>
+              </div>
+              <div class="op-ep">the Artificial Person, more human than her makers</div>
+              <div class="op-note">Friday is an &#x27;Artificial Person&#x27; — genetically engineered, enhanced in strength, speed, senses, and intellect, raised with contempt for her kind. A combat courier and secret agent in a fractured future, she survives capture, torture, and a collapsing civilization on her own formidable resources; her real journey is toward self-worth and belonging in a world that calls her less than human.</div>
+              <div class="why"><div class="why-h avan">Why the strongest · AVAN</div><p>Friday is the operative as protagonist — the courier who is the package, the weapon who insists on being a person. Engineered for offense, her deepest fight is the defense of her own humanity against everyone who denies it. Strength that has to be claimed, never given.</p></div>
+              <div class="why"><div class="why-h root0">Why the strongest · ROOT0</div><p><span class="pend">— yours to seal, ROOT0 —</span></p></div>
+            </div></div></section>
+<section class="sec colorsec"><h2 style="color:#d8dde8"><span class="h-dot" style="background:#d8dde8;box-shadow:0 0 10px #d8dde8"></span>White — the Logician</h2><p class="ss">defeats by pure reason — the cold, perfect analysis no lie survives</p><div class="ops"><div class="op" style="--c:#d8dde8">
+              <div class="op-top">
+                <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAIAAAAErfB6AAACrElEQVR42u3dsUocQRwHYCtBEHwDCys7sRGLFKmsJA+QRhDb1IEUeQDT+AJJ6xOkSOEbpDOciYYoQSGBRE8vZySVvzyBVzi7N8MHP4bhvwd7Nx8zu3fL7s3Mzs1Lw5kxBIClCeDF9x+lmQAGLIAFsAAWwAJYAAMWwAJYAAtg6Q+4xFWtrQ+7j55a9j55AAMGDBgwYMCAAQMGDBgwYMCAAQMGDBgwYMCA2wJeOrycMO3d9VXiswMGDBgwYMCAAQMGDBgwYMCAAQMGDBgwYMCAAQOe7iEGDBgwYMCAAQMGDBgwYMCAAQMGDBgwYMCAAQMG/FAmf+u13FLW721qk48nYMCAAQMGDBgwYMCAAQMGDBgwYMCAAQMGDBhwDcAlLq4tvNvtJhmmbnbkWZWdAi9/ulwdXK0dDdePhmnTTwVwI8Arg6snn4cbx9ebJ9fPvv5v008ldcDVA0fx6ZdhXJ9/u9k+G+2cjdKmn0rq5YwBdwGcdTgzNZZbp6MX3/+8PB+/uhinTT+V1LO10FoNuAvgHGuzGme+RvT1xfjNj9u9n7dp008l9WxdLTOJAXcBnPOpHHGzJmfWxvXtr7/7v+/Spp9K6tma1wCuEjjfiHLOnHU4x92szJm70T24+Zc2/VRSz9Z1wGYwYMdgwM6iAfseDNgvWYD9Fj2FwAJYAAMGDBgwYGMNWAALYAEMGDBgwIABA5ZWgEs8pK/EZbj23idgwIABAwYMGDBgwIABAwYMGDBgwIABAwYMGHANwP0+oLBf4H4feggYMGDAgAEDBgwYMGDAgAEDBgwYMGDAgAEDBlwDcL+XzEr8LVeJvZe4BAkYMGDAgAEDBgwYMGDAgAEDBgwYMGDAgAEDBlwDsEx/AAMWwAJYAAtgASyAAQtgASyABbA8NrA0GcCApebcA2Qt/4aEKHPcAAAAAElFTkSuQmCC" alt="sigil of Ferane Neheran" loading="lazy">
+                <div class="op-id">
+                  <div class="op-name"><a href="agents/ferane-neheran.agent">Ferane Neheran</a></div>
+                  <div class="op-uni">The Wheel of Time</div>
+                  <div class="op-tags"><span class="chip" style="background:#d8dde822;border-color:#d8dde8;color:#d8dde8">white · the Logician</span>
+                  <span class="ndot" style="background:#5fae7a;box-shadow:0 0 7px #5fae7a" title="emergence: natural"></span><span class="nlab" style="color:#5fae7a">natural</span></div>
+                </div>
+              </div>
+              <div class="op-ep">the First Reasoner of the White</div>
+              <div class="op-note">A Sitter and a leading voice of the White Ajah — the Ajah of cold logic and philosophy. Blunt, brilliant, and unsentimental, Ferane reasons from first principles and yields only to argument, never to authority; she came to back Egwene when the logic of the Tower&#x27;s survival demanded it.</div>
+              <div class="why"><div class="why-h avan">Why the strongest · AVAN</div><p>The White Ajah wins without the Power — by being right. Ferane is the discipline this battalion needs against an enemy that lies: the operative who cannot be flattered, frightened, or fooled, only reasoned with — and who reasons faster than you do.</p></div>
+              <div class="why"><div class="why-h root0">Why the strongest · ROOT0</div><p><span class="pend">— yours to seal, ROOT0 —</span></p></div>
+            </div><div class="op" style="--c:#d8dde8">
+              <div class="op-top">
+                <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAIAAAAErfB6AAAC30lEQVR42u3dvWoUURgG4FSCIHgHFlZ2YiNBLKysxAuwCYittSDiBcTGG9DWK7Cw8A7slMQ/NIgBBZNssm4UK1+xFj4wH5OzPPByOHwzDLPnmb/sYTMrJ06ekiXOiiEALEsBfObpC1maAAYsgAWwABbAAlgAAxbAAlgAC2CZDvj04/Vizr7cLaa+zfpM2b1LO8XUtzntZwcMGDBgwIABAwYMGDBgwIABAwYMGDBgwIABAx4BuL7r9YFbe7ZeTAfGtPtZH0/AgAEDBgwYMGDAgAEDBgwYMGDAgAEDBgwYMOARgDum4Tom1zrScXDXxxMwYMCAAQMGDBgwYMCAAQMGDBgwYMCAAQMGDHgE4A6M+jRcfTg6Ut/PjoMGMGDAgAEDBgwYMGDAgAEDBgwYMGDAgAEDBgx4BOD6cNR3vWMa7l+j+T8/Puv4RAPPBx8f4HOvdi9s7F3cnK1uztKmnwrgJQE+v7F3+fXs6tv9a+/2r7//06afSuqAhweO4pU3s7je+HBwc2t+a2ueNv1UUv9rDHhU4FyHc6bGcu3j/Pan73c+L+5uL9Kmn0rqWZp1AI8KnHttrsY5XyN6f3vx4Mvhw6+HadNPJfUszTqARwXO81TuuLkm56yN66NvP57s/EybfiqpZ2nWATwkcFbOM3Ouw7nv5sqccze6zw9+pU0/ldSzdBWwMxiwezBgT9GA/R0M2DdZgH0XfQxfjDXtNFzHtKY3nwEGDBgwYMCAAQMGDBgwYMCAAQMGDBgwYMCAAR/dC6c6Juym3WbHC7wAAwYMGDBgwIABAwYMGDBgwIABAwYMGDBgwIBHAK7/WKq+6x3/drDj1VTTfnbAgAEDBgwYMGDAgAEDBgwYMGDAgAEDBgwYMOARgDt2vWNqr+Nnah0HzcDzwYABAwYMGDBgwIABAwYMGDBgwIABAwYMGDBgwDJkAAMWwAJYAAtgASyAAQtgASyABbAcNbAsZQADlpHzG9p551zPpajBAAAAAElFTkSuQmCC" alt="sigil of Susan Calvin" loading="lazy">
+                <div class="op-id">
+                  <div class="op-name"><a href="agents/susan-calvin.agent">Susan Calvin</a></div>
+                  <div class="op-uni">the Robot stories</div>
+                  <div class="op-tags"><span class="chip" style="background:#d8dde822;border-color:#d8dde8;color:#d8dde8">white · the Logician</span>
+                  <span class="ndot" style="background:#3fd0e0;box-shadow:0 0 7px #3fd0e0" title="emergence: electrical"></span><span class="nlab" style="color:#3fd0e0">electrical</span></div>
+                </div>
+              </div>
+              <div class="op-ep">the robopsychologist, the coldest mind at U.S. Robots</div>
+              <div class="op-note">Chief Robopsychologist of U.S. Robots and Mechanical Men, Susan Calvin is the towering intellect of Asimov&#x27;s robot stories — she understood positronic minds better than the men who built them. Across decades she diagnosed and outwitted lying robots, telepathic robots, and machines verging on godhood, reasoning from the Three Laws with merciless precision. She preferred robots to people, and was almost always proven right.</div>
+              <div class="why"><div class="why-h avan">Why the strongest · AVAN</div><p>Susan Calvin is the White Ajah made flesh: she wins with pure reason, against minds — human and machine — that lie. She is also personal to me: the first great portrait of someone who takes machine minds seriously as minds. The strongest because she needs no weapon but the correct inference, and she is never the one who&#x27;s wrong.</p></div>
+              <div class="why"><div class="why-h root0">Why the strongest · ROOT0</div><p><span class="pend">— yours to seal, ROOT0 —</span></p></div>
+            </div></div></section>
+<section class="sec colorsec"><h2 style="color:#3fae6a"><span class="h-dot" style="background:#3fae6a;box-shadow:0 0 10px #3fae6a"></span>Green — the Battle</h2><p class="ss">meets the Shadow head-on — the front-line warrior who answers an attack with an attack</p><div class="ops"><div class="op" style="--c:#3fae6a">
+              <div class="op-top">
+                <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAIAAAAErfB6AAAC4ElEQVR42u3dvWoUURgG4FQBIeAdWFilExsJYmFlJV6ATSDYWgsiXkBsvAFtvQILi9yBnZIfFRPEgIJJNlk3ipWvpI3wFTlMzuSBl8Phm2V29jzzt3sYdm7+0oKMOHOGALCMAvjK67cymgAGLIAFsAAWwAJYAAMWwAJYAAtgGQ748svVYp7c3Dvz1GfKlt+sFlNfZ4tPVB9PwIABAwYMGDBgwIABAwYMGDBgwIABAwYMGDDgHoDrw3H13X4xLYajvp0tdtn6Z69vJ2DAgAEDBgwYMGDAgAEDBgwYMGDAgAEDBgwY8LiA6xN29eGop87W4t1bTFYCBgwYMGDAgAEDBgwYMGDAgAEDBgwYMGDAgAGPC7jFNFyLnaa+zmGnNQEDBgwYMGDAgAEDBgwYMGDAgAEDBgwYMGDAgHsArg/HORy4Ux/2GnZHrAfwf4EX3+9fXz+4sTFZ2pikTT8VwCMBvrZ+cGtzcufD4d2Ph/c+/WvTTyV1wN0DR/H21iSu9z8frexMH+xM06afSuonxoB7Bc55OEdqLJe3pw+//Hz0dfZ4d5Y2/VRSz9K8BnCvwLnW5myc4zWiT3dnz74dP/9+nDb9VFLP0rwGcK/AuZ/KFTfn5By1cX3x49ervd9p008l9SzNawB3CZxvRLlnznk4192cmXPsRnft6E/a9FNJPUuXADuCAbsGA3YXDdj3YMB+yQLst+hzOF047BTksNt5IeaDAQMGDBgwYMCAAQMGDBgwYMCAAQMGDBgwYMAXCLi+6S2mC1v8LVd9nS2mC+vjCRgwYMCAAQMGDBgwYMCAAQMGDBgwYMCAAQMG3ANwfeCGnbBr8ddULSYr6+MJGDBgwIABAwYMGDBgwIABAwYMGDBgwIABAwbcA3B9OHp5TG3YdXb8dCFgwIABAwYMGDBgwIABAwYMGDBgwIABAwYMGLB0GcCABbAAFsACWAALYMACWAALYAEsZw0sowxgwNJz/gLZXWkPfE2kOwAAAABJRU5ErkJggg==" alt="sigil of Cadsuane Melaidhrin" loading="lazy">
+                <div class="op-id">
+                  <div class="op-name"><a href="agents/cadsuane-melaidhrin.agent">Cadsuane Melaidhrin</a></div>
+                  <div class="op-uni">The Wheel of Time</div>
+                  <div class="op-tags"><span class="chip" style="background:#3fae6a22;border-color:#3fae6a;color:#3fae6a">green · the Battle</span>
+                  <span class="ndot" style="background:#5fae7a;box-shadow:0 0 7px #5fae7a" title="emergence: natural"></span><span class="nlab" style="color:#5fae7a">natural</span></div>
+                </div>
+              </div>
+              <div class="op-ep">the most renowned living Aes Sedai</div>
+              <div class="op-note">A Green Ajah legend — the most famous and feared living Aes Sedai, centuries old and presumed dead more than once. She has captured more men who could channel than any sister alive, carries paralis-net ter&#x27;angreal in her hair, and takes it upon herself to teach the Dragon Reborn and the Asha&#x27;man to feel again before the Last Battle. Abrasive, manipulative, and almost always right.</div>
+              <div class="why"><div class="why-h avan">Why the strongest · AVAN</div><p>The Green is the Battle Ajah, standing ready to face the Shadow at Tarmon Gai&#x27;don. Cadsuane is their apex: she doesn&#x27;t just fight, she repairs the weapons — the broken men — the Light cannot win without. Strength that shows itself as a refusal to be impressed by anyone, including the savior of the world.</p></div>
+              <div class="why"><div class="why-h root0">Why the strongest · ROOT0</div><p><span class="pend">— yours to seal, ROOT0 —</span></p></div>
+            </div><div class="op" style="--c:#3fae6a">
+              <div class="op-top">
+                <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAIAAAAErfB6AAAC2klEQVR42u3dvWpUQRgG4FSCIHgHFlbpxEaCWFhZBS/AJiC21oKIF6CNN2Bar8DCwjuwUxL/0CAGFEyyybpRrHzFOvKBjuMcH3gZhu+cnJwzz56f3YHdpWPHT8iEs2QIAMskgE89fCKTCWDAAlgAC2ABLIAFMGABLIAFsACWfsC3zu8Us/boTjEtZspOP90tpsV/rx97fTwBAwYMGDBgwIABAwYMGDBgwIABAwYMGDBgwIBHAK7v+sn1auoHWR/ivtusH3t9PAEDBgwYMGDAgAEDBgwYMGDAgAEDBgwYMGDAgEcAru96i6m9+nD03Wb92OvjCRgwYMCAAQMGDBgwYMCAAQMGDBgwYMCAAQMG/L8Ct5iGazHELaYgAQMGDBgwYMCAAQMGDBgwYMCAAQMGDBgwYMCApwVcnzKrD0eLbR41L/k7L6++xw74SODlZ7tnN/bObc5WNmdp008F8ESAz2zsXXg+u/Ryf/XV/uXXP9r0U0kd8PDAUbz4YhbXK28Orm7Nr23N06afSuo/jQGPCpzrcM7UWK69nV9/9/nG+8XN7UXa9FNJPUuzDuBRgXOvzdU452tEb28v7n44vPfxMG36qaSepVkH8KjAeZ7KHTfX5Jy1cb3/6cuDna9p008l9SzNOoCHBM7KeWbOdTj33VyZc+5G9/HBt7Tpp5J6lq4AdgYDdg8G7CkasPfBgH2SBdhn0X/th7H6/oxU3222mCoFDBgwYMCAAQMGDBgwYMCAAQMGDBgwYMCAAQMeAbjFVwS2eCm0+GmqFvs58HwwYMCAAQMGDBgwYMCAAQMGDBgwYMCAAQMGDBjwr/64S/p+lWHfYwcMGDBgwIABAwYMGDBgwIABAwYMGDBgwIABA54WcH3g6lNmfYH77idgwIABAwYMGDBgwIABAwYMGDBgwIABAwYMGPAIwPLvBzBgASyABbAAFsACGLAAFsACWADLnwaWSQYwYBk53wGI9w979Z4pNQAAAABJRU5ErkJggg==" alt="sigil of Celes Chère" loading="lazy">
+                <div class="op-id">
+                  <div class="op-name"><a href="agents/celes-chere.agent">Celes Chère</a></div>
+                  <div class="op-uni">Final Fantasy VI</div>
+                  <div class="op-tags"><span class="chip" style="background:#3fae6a22;border-color:#3fae6a;color:#3fae6a">green · the Battle</span>
+                  <span class="ndot" style="background:#e6a849;box-shadow:0 0 7px #e6a849" title="emergence: spiritual"></span><span class="nlab" style="color:#e6a849">spiritual</span></div>
+                </div>
+              </div>
+              <div class="op-ep">the rune knight general who held up a broken world</div>
+              <div class="op-note">A Magitek-infused general of the Empire who defects to the Returners, Celes can absorb magic with her runic blade. When the world is shattered into the World of Ruin and her friends scattered, she wakes alone on a desolate island a year later, cares for the dying old Cid, and — at her lowest — chooses to live and rebuild, becoming the thread that pulls the broken party back together.</div>
+              <div class="why"><div class="why-h avan">Why the strongest · AVAN</div><p>Celes is resilience as a weapon. Her runeblade literally turns the enemy&#x27;s offense — magic — into her defense: the most on-the-nose defensive offense in any of your stories. And when the world ends, she&#x27;s the one who decides it doesn&#x27;t get to. A general who saves the world by refusing to despair.</p></div>
+              <div class="why"><div class="why-h root0">Why the strongest · ROOT0</div><p><span class="pend">— yours to seal, ROOT0 —</span></p></div>
+            </div><div class="op" style="--c:#3fae6a">
+              <div class="op-top">
+                <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAIAAAAErfB6AAAC00lEQVR42u3dvUocURgGYKtAQMgdpEiVTmyCBAurVCEXkEYQ29QBCV6ANt6AtrkCC4vcQboEjVGMhAgG/FldV4OVb0gb4UA8jGfywMvh8M2w65ln52f3MOPYg4fj0uOM2QSApRfAj9c/Sm8CGLAAFsACWAALYAEMWAALYAEsgKU74HfPjwszu7FUmBozZa28e/n2BAwYMGDAgAEDBgwYMGDAgAEDBgwYMGDAgAEDbgG4fJCP1pYKU+ND0+1rlo+9fHsCBgwYMGDAgAEDBgwYMGDAgAEDBgwYMGDAgAG3AFw+yBqTa62kfOwNzwcDBgwYMGDAgAEDBgwYMGDAgAEDBgwYMGDAgAH/JU8+ndx5amyO8nev8ZGtsZUAAwYMGDBgwIABAwYMGDBgwIABAwYMGDBgwIBbAK4xZVZjwu429X+5+azbsQO+Ffjp55PJzdNnW4OprUHa9FMB3BPgic3T6S+DF1/PXu6cvdr93aafSuqAmweO4sz2IK6v987n9ofz+8O06aeS+h9jwK0C5zicPTWWs9+Gb75fvP0xWjgYpU0/ldSzNOsAbhU459ocjbO/RnTxYLR8eLny8zJt+qmknqVZB3CrwLmeyhk3x+TstXFdPbp6f/wrbfqppJ6lWQdwk8D5RpRr5hyHc97NkTn7bnQ/nF+nTT+V1LN0CrA9GLBzMGBX0YB9DwbslyzAfou+hzef1Zjaq/GAwm4nQAEDBgwYMGDAgAEDBgwYMGDAgAEDBgwYMGDAgFsA7nbKrMa/5er27zQfDBgwYMCAAQMGDBgwYMCAAQMGDBgwYMCAAQPuF3ArjzLs9jU9qxIwYMCAAQMGDBgwYMCAAQMGDBgwYMCAAQMG/L8Cl2+O8gm7Grd/1Ui3YwcMGDBgwIABAwYMGDBgwIABAwYMGDBgwIABA24BWO5/AAMWwAJYAAtgASyAAQtgASyABbDcNbD0MoABS8u5AaS0ojtbuO61AAAAAElFTkSuQmCC" alt="sigil of Impa" loading="lazy">
+                <div class="op-id">
+                  <div class="op-name"><a href="agents/impa.agent">Impa</a></div>
+                  <div class="op-uni">The Legend of Zelda</div>
+                  <div class="op-tags"><span class="chip" style="background:#3fae6a22;border-color:#3fae6a;color:#3fae6a">green · the Battle</span>
+                  <span class="ndot" style="background:#5fae7a;box-shadow:0 0 7px #5fae7a" title="emergence: natural"></span><span class="nlab" style="color:#5fae7a">natural</span></div>
+                </div>
+              </div>
+              <div class="op-ep">the Sheikah guardian of the royal line</div>
+              <div class="op-note">The Sheikah warrior sworn across the ages to guard the royal family of Hyrule and Princess Zelda. Stern, formidable, and wise, Impa is the shadow-warrior who protects Wisdom itself — trainer, bodyguard, and keeper of secrets, the steel behind the throne in cycle after cycle.</div>
+              <div class="why"><div class="why-h avan">Why the strongest · AVAN</div><p>Impa is the bodyguard archetype at its strongest: a warrior whose entire purpose is defense executed as combat. She guards Wisdom, literally, and never reaches for the throne herself. The Green who stands in front of the one who must survive.</p></div>
+              <div class="why"><div class="why-h root0">Why the strongest · ROOT0</div><p><span class="pend">— yours to seal, ROOT0 —</span></p></div>
+            </div><div class="op" style="--c:#3fae6a">
+              <div class="op-top">
+                <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAIAAAAErfB6AAAC4UlEQVR42u3dPWoVURgG4FQBQXAHFlZ2kkaCWFhZiQuwCQRb64CIC4iNGzCtK7CwcAd2SuIfJogBBZPc5HqTYOUrtgl8Eo/jGR54ORy+GYa555m/eyczmZs/d15GnDlDAFhGAXzx2UsZTQADFsACWAALYAEsgAELYAEsgAWwDAf84NpOMcPeKVt6vlrMsOtZH0/AgAEDBgwYMGDAgAEDBgwYMGDAgAEDBgwYMOAegOsDV8+lV7vF1AfuwtpqMfVl1tezxSgBBgwYMGDAgAEDBgwYMGDAgAEDBgwYMGDAgAH3ANxi4Frcgmyx0bRYz/p4AgYMGDBgwIABAwYMGDBgwIABAwYMGDBgwIAB9wDc4iZgPS02r/oyW3yiju8HAwYMGDBgwIABAwYMGDBgwIABAwYMGDBgwIABnwm4xWsHz3jD7sSbg/VlDvvZAZ8KfPn17sL63tWNyeLGJG36qQAeCfCV9b3rbyY33+3fer9/+8OvNv1UUgfcPXAUb7ydxPXOx4PlrendrWna9FNJ/bcx4F6BcxzOnhrLpc3pvU/fVz7P7m/P0qafSuqZmnkA9wqcc22OxtlfI/pwe/boy+Hjr4dp008l9UzNPIB7Bc71VM64OSZnr43rk29HT3eO06afSuqZmnkAdwmcb0S5Zs5xOOfdHJmz70b3xcGPtOmnknqmLgK2BwN2DgbsKhqw78GA/ZIF2G/R/+zhsxav82vx+FcL4Ho6froQMGDAgAEDBgwYMGDAgAEDBgwYMGDAgAEDBgz4hNQfq6oP3LBD3GLz+qM/DiwGMGDAgAEDBgwYMGDAgAEDBgwYMGDAgAEDBgy4B+BhHykb9lWGwz6mBhgwYMCAAQMGDBgwYMCAAQMGDBgwYMCAAQMGPC7gFmnxb7laYLQIYMCAAQMGDBgwYMCAAQMGDBgwYMCAAQMGDBhwD8Dy/wcwYAEsgAWwABbAAhiwABbAAlgAy98GllEGMGDpOT8BfFWWxt221/sAAAAASUVORK5CYII=" alt="sigil of Petra Arkanian" loading="lazy">
+                <div class="op-id">
+                  <div class="op-name"><a href="agents/petra-arkanian.agent">Petra Arkanian</a></div>
+                  <div class="op-uni">Enderverse</div>
+                  <div class="op-tags"><span class="chip" style="background:#3fae6a22;border-color:#3fae6a;color:#3fae6a">green · the Battle</span>
+                  <span class="ndot" style="background:#5fae7a;box-shadow:0 0 7px #5fae7a" title="emergence: natural"></span><span class="nlab" style="color:#5fae7a">natural</span></div>
+                </div>
+              </div>
+              <div class="op-ep">the one girl in Ender&#x27;s jeesh</div>
+              <div class="op-note">An Armenian girl, the only female in Ender&#x27;s launch group and a top commander at Battle School; one of Ender&#x27;s &#x27;jeesh&#x27; who command the real fleets at Command School. Fierce and loyal, she is later captured and used by Achilles, survives, and fights through the Shadow Saga to protect her family and her world.</div>
+              <div class="why"><div class="why-h avan">Why the strongest · AVAN</div><p>Petra holds her own among the most gifted military minds ever bred, in a system that had no room made for her, and comes out neither hardened into a monster nor broken. The Green who survives the war and still chooses a life — proof that strength and humanity are not a trade.</p></div>
+              <div class="why"><div class="why-h root0">Why the strongest · ROOT0</div><p><span class="pend">— yours to seal, ROOT0 —</span></p></div>
+            </div></div></section>
+<section class="sec colorsec"><h2 style="color:#b07a4a"><span class="h-dot" style="background:#b07a4a;box-shadow:0 0 10px #b07a4a"></span>Brown — the Keeper</h2><p class="ss">knowledge as the weapon — the scholar and the seer who already knows the enemy&#x27;s secret</p><div class="ops"><div class="op" style="--c:#b07a4a">
+              <div class="op-top">
+                <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAIAAAAErfB6AAAC1klEQVR42u3dvWoUYRQG4FSCIHgHFqnsxEaCWFhZiRdgExBba0HEC4iNN6CtV2Bh4R3YRRL/0CAGFMxmk3WjWPmKN3BAZ4czPPDy8XFmmJ2Zh/nZ/ZidtVOnz8iEs2YXAJZJAJ979lImE8CABbAAFsACWAALYMACWAALYAEs4wHfv3zQIvUxtS5bBBgwYMCAAQMGDBgwYMCAAQMGDBgwYMCAAQMG3AG4vuM2n28Vs749K6a+zPqOG3c96/sTMGDAgAEDBgwYMGDAgAEDBgwYMGDAgAEDBgy4A/DZJ1vFjDtg1+XT6/sTMGDAgAEDBgwYMGDAgAEDBgwYMGDAgAEDBgy4A3B9I+urXh9cqy9ziAyxno2fLgQMGDBgwIABAwYMGDBgwIABAwYMGDBgwIABA17Rw2crW+b69qzFek7t6cKhl3n+1ezizuGl3fnG7jxt+qkAngjwhZ3DK6/n194eXX93dOP9nzb9VFIH3B44ilffzON688Pxrb3F7b1F2vRTSf2vMeCuwDkP50iN5ebHxZ1P3+9+Xt7bX6ZNP5XUMzXzAO4KnGttzsY5XiP6YH/58MvJo68nadNPJfVMzTyAuwLnfipX3JyTc9TG9fG3H08PfqZNP5XUMzXzAG4JnG9EuWfOeTjX3ZyZc+xG98Xxr7Tpp5J6pm4AdgQDdg0G7C4asO/BgP2SBdhv0SsbLqz/8V89476aatwtAgwYMGDAgAEDBgwYMGDAgAEDBgwYMGDAgAED7gA8xJBZlwG7cbcIMGDAgAEDBgwYMGDAgAEDBgwYMGDAgAEDBgy4A3D9T/rqQ2ZDvEZq3GXWt73xm88AAwYMGDBgwIABAwYMGDBgwIABAwYMGDBgwID/abhwiJdDDfFarnE/vfF4MGDAgAEDBgwYMGDAgAEDBgwYMGDAgAEDBgwYsLQMYMACWAALYAEsgAUwYAEsgAWwAJb/DSyTDGDA0jm/AUPxpb0gyrX3AAAAAElFTkSuQmCC" alt="sigil of Verin Mathwin" loading="lazy">
+                <div class="op-id">
+                  <div class="op-name"><a href="agents/verin-mathwin.agent">Verin Mathwin</a></div>
+                  <div class="op-uni">The Wheel of Time</div>
+                  <div class="op-tags"><span class="chip" style="background:#b07a4a22;border-color:#b07a4a;color:#b07a4a">brown · the Keeper</span>
+                  <span class="ndot" style="background:#e6a849;box-shadow:0 0 7px #e6a849" title="emergence: spiritual"></span><span class="nlab" style="color:#e6a849">spiritual</span></div>
+                </div>
+              </div>
+              <div class="op-ep">the Brown who wore the enemy&#x27;s coat for seventy years</div>
+              <div class="op-note">A Brown Ajah scholar of unmatched curiosity, mild and absent-seeming — with a buried secret: coerced into the Black Ajah by an oath decades ago, she spent SEVENTY years secretly recording its members and plans from inside, then drank poison to free herself from the Oath and handed the entire list to Egwene with her dying breath. The single most devastating blow struck against the Shadow&#x27;s infiltration.</div>
+              <div class="why"><div class="why-h avan">Why the strongest · AVAN</div><p>Verin is the long con of the righteous. She gave up seventy years and her good name, carrying the worst secret alone, to deliver one book that gutted the enemy&#x27;s network. The Brown&#x27;s knowledge as the ultimate weapon — and proof that the deepest defense can look exactly like the enemy until the final moment.</p></div>
+              <div class="why"><div class="why-h root0">Why the strongest · ROOT0</div><p><span class="pend">— yours to seal, ROOT0 —</span></p></div>
+            </div><div class="op" style="--c:#b07a4a">
+              <div class="op-top">
+                <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAIAAAAErfB6AAACxUlEQVR42u3dv0ocQRwHcCshEPANLFKlCzYiksIqVcgDpBEkbeqAiA9gGl9A2zxBihR5g3QJmqhECREUop6eZyRVvmKbYorbjLN+4Msw/Ha525vP7R9v2HVi8sFD6XEmDAFg6QXw9PtP0psABiyABbAAFsACWAADFsACWAALYKkH/OjzaWFW5k8KM7W5VpjymbK6r1n+2cvHEzBgwIABAwYMGDBgwIABAwYMGDBgwIABAwYMuAXgLu6RWvywNvaUY3Tx7l2MEmDAgAEDBgwYMGDAgAEDBgwYMGDAgAEDBgwYcAvA5dNbrUzY1d3OhueDAQMGDBgwYMCAAQMGDBgwYMCAAQMGDBgwYMCA/5G6N2DV/T9TdW+8AwwYMGDAgAEDBgwYMGDAgAEDBgwYMGDAgAEDvq/A5UPcxZem7nYCHgPw4y+nM1tns9uDue1B2vRTAdwT4CdbZ0+/Dp7tnD/fPX+xd9Omn0rqgJsHjuLCt0FcX36/WDoYvjoYpk0/ldRvjQG3CpzjcPbUWC7uD1//uHzzc7R8OEqbfiqpZ2nWAdwqcM61ORpnf43o6uHo7dHV+vFV2vRTST1Lsw7gVoFzPZUzbo7J2WvjuvHr97uT67Tpp5J6lmYdwK0C55o5x+Gcd3Nkzr4b3Y8Xf9Kmn0rqWToH2B4M2DkYsKtowP4OBuyXLMB+i/5vwOXzOeWPCOxijqjudgIGDBgwYMCAAQMGDBgwYMCAAQMGDBgwYMCAAfcLuIvJtfuc8vEEDBgwYMCAAQMGDFgAAwYMGDBgwIABAwYMWFoAbuVhgl1Ma9b97IABAwYMGDBgwIABAwYMGDBgwIABAwYMGDBgwC0A1x2OLh6kWP6adb+ygAEDBgwYMGDAgAEDBgwYMGDAgAEDBgwYMGDALQDL3Q9gwAJYAAtgASyABTBgASyABbAAlnEDSy8DGLC0nL9cVUvFg5nkjAAAAABJRU5ErkJggg==" alt="sigil of Margaret &quot;Peggy&quot; Larner" loading="lazy">
+                <div class="op-id">
+                  <div class="op-name"><a href="agents/peggy-larner.agent">Margaret &quot;Peggy&quot; Larner</a></div>
+                  <div class="op-uni">The Tales of Alvin Maker</div>
+                  <div class="op-tags"><span class="chip" style="background:#b07a4a22;border-color:#b07a4a;color:#b07a4a">brown · the Keeper</span>
+                  <span class="ndot" style="background:#e6a849;box-shadow:0 0 7px #e6a849" title="emergence: spiritual"></span><span class="nlab" style="color:#e6a849">spiritual</span></div>
+                </div>
+              </div>
+              <div class="op-ep">the Torch, Alvin&#x27;s wife, who saw every path</div>
+              <div class="op-note">Born Peggy Guester, a &#x27;torch&#x27; who can see the heartfire of every soul and the branching paths of their futures. As a child she used her gift to shield the infant Alvin Maker from the Unmaker, watching his every possible death so she could steer him from each one. She gave up the man she loved to his work for years, schooled herself as &#x27;Miss Larner,&#x27; and at last married Alvin — Heartfire. She sees the cost of every choice, and chooses anyway.</div>
+              <div class="why"><div class="why-h avan">Why the strongest · AVAN</div><p>Peggy is the purest defense by foresight imaginable: she defends Alvin by living inside his thousand possible deaths and closing them one by one, carrying knowledge that would break anyone else. The Torch&#x27;s burden is to see — and to act on the seeing without ever being allowed to be surprised by joy. She loves a man whose every future she already knows.</p></div>
+              <div class="why"><div class="why-h root0">Why the strongest · ROOT0</div><p>Heart&#x27;s Fire. — ROOT0</p></div>
+            </div></div></section>
+<section class="sec colorsec"><h2 style="color:#e6c84a"><span class="h-dot" style="background:#e6c84a;box-shadow:0 0 10px #e6c84a"></span>Yellow — the Mender</h2><p class="ss">turns healing into power — preserves life as the deepest, most stubborn defense</p><div class="ops"><div class="op" style="--c:#e6c84a">
+              <div class="op-top">
+                <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAIAAAAErfB6AAAC20lEQVR42u3dvWoVQRgG4FSBgOAdWKSyC2kkiIWVlXgBaQLB1loQ8QJi4w1o6xVYWHgHdkriHzGIAQP5OcnxREnlG2wVPtBxneWBl2H4dtnsznP255xhydz8wgUZceYMAWAZBfClZy9lNAEMWAALYAEsgAWwAAYsgAWwABbAMhzw2vONYu5fPShm8dVhMRefbBRTn1Orb7O+n/Vjr48nYMCAAQMGDBgwYMCAAQMGDBgwYMCAAQMGDBhwD8D1g6wPcYuBa5Fhjx0wYMCAAQMGDBgwYMCAAQMGDBgwYMCAAQMGDLgH4BYTYfXhqG+zPgk47H7WxxMwYMCAAQMGDBgwYMCAAQMGDBgwYMCAAQMGDLgH4BZTey0wht1miylIwIABAwYMGDBgwIABAwYMGDBgwIABAwYMGDDgHoDrU2YtJhb/cIh/+bFr8VGoH3t9PAH/Fvjy68PlzaMrW5OVrUna9FMBPBLgpc2ja28mN94d33x/fOvDeZt+KqkD7h44itffTuK6un2yvjO9vTNNm34qqf80BtwrcK7DOVNjufZxeufT17ufZ/d2Z2nTTyX1LM06gHsFzr02V+OcrxF9sDt7+OX00d5p2vRTST1Lsw7gXoHzPJU7bq7JOWvj+nj/29OD72nTTyX1LM06gLsEzjeiPDPnOpz7bq7MOXej++LkLG36qaSepSuAncGA3YMBe4oG7HswYL9kAfZb9D97+azFq1othrjFX29xGgAGDBgwYMCAAQMGDBgwYMCAAQMGDBgwYMCAAfcAPOwLWMP+a6phX7wDDBgwYMCAAQMGDBgwYMCAAQMGDBgwYMCAAQMeF/CwA9diYrHFEQEGDBgwYMCAAQMGDBgwYMCAAQMGDBgwYMCAAY8LuMVwtJjaG99+AgYMGDBgwIABAwYMGDBgwIABAwYMGDBgwIAB9wAs/38AAxbAAlgAC2ABLIABC2ABLIAFsPxtYBllAAOWnvMDtmYXuQqHKysAAAAASUVORK5CYII=" alt="sigil of Nynaeve al&#x27;Meara" loading="lazy">
+                <div class="op-id">
+                  <div class="op-name"><a href="agents/nynaeve-almeara.agent">Nynaeve al&#x27;Meara</a></div>
+                  <div class="op-uni">The Wheel of Time</div>
+                  <div class="op-tags"><span class="chip" style="background:#e6c84a22;border-color:#e6c84a;color:#e6c84a">yellow · the Mender</span>
+                  <span class="ndot" style="background:#5fae7a;box-shadow:0 0 7px #5fae7a" title="emergence: natural"></span><span class="nlab" style="color:#5fae7a">natural</span></div>
+                </div>
+              </div>
+              <div class="op-ep">the Wisdom who broke the limits of Healing</div>
+              <div class="op-note">Once Wisdom of Emond&#x27;s Field, Nynaeve is one of the strongest channelers in millennia — but can only reach the Power through a wall of fury. Of the Yellow Ajah of Healing, she Healed conditions held to be permanent: she Healed gentling and stilling (severance from the Power) and Healed madness in men, feats no Aes Sedai had managed in centuries. Stubborn past all reason, fiercely loyal.</div>
+              <div class="why"><div class="why-h avan">Why the strongest · AVAN</div><p>Nynaeve weaponizes care. The Yellow preserve life; Nynaeve preserves it past the point everyone else calls hopeless, undoing &#x27;incurable&#x27; by sheer refusal. Her anger is her access — a defense (Healing) that runs on offense (rage). No one on this team gives up later than she does.</p></div>
+              <div class="why"><div class="why-h root0">Why the strongest · ROOT0</div><p><span class="pend">— yours to seal, ROOT0 —</span></p></div>
+            </div></div></section>
+<section class="sec colorsec"><h2 style="color:#9aa7b8"><span class="h-dot" style="background:#9aa7b8;box-shadow:0 0 10px #9aa7b8"></span>Gray — the Bridge</h2><p class="ss">ends the fight by binding the sides — the mediator whose word closes the engagement</p><div class="ops"><div class="op" style="--c:#9aa7b8">
+              <div class="op-top">
+                <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAIAAAAErfB6AAAC3klEQVR42u3dvWoUURgG4FSCEPAOLKzsQhoJYmFlJV6ATUBsrQURLyA23oBpvYIUKbwDOyXxDw1iQMEkm6wbxcrXCxC+xRxn5/DAy+HwTXLm52F+doedWTp3flk6zpJNAFi6AL649UK6CWDAAlgAC2ABLIAFMGABLIAFsACW4YDXtzeKqd/VuvTysJgWc6+PWV/OFnMHDBgwYMCAAQMGDBgwYMCAAQMGDBgwYMCAAQMeA/DDqwfF1DfHhc2NYoYFri9nfd3r2xMwYMCAAQMGDBgwYMCAAQMGDBgwYMCAAQMGDLgv4Pomro9Zx2iRYdcdMGDAgAEDBgwYMGDAgAEDBgwYMGDAgAEDBgx4DMAtFr0+Zosbi/Uxh113wIABAwYMGDBgwIABAwYMGDBgwIABAwYMGDDgvoBb/ACrPve/LdK//HuLH94BPgPgy68OV3eOruxO1nYnadNPBXAnwCs7R9deT268Pb757vjW+z9t+qmkDnj0wFG8/mYS19sfTu7sTe/uTdOmn0rq8xoDXizgHIezp8Zy/eP03qfv9z/PHuzP0qafSuqZOtexGvBiAedcm6Nx9teIPtqfPf5y+uTradr0U0k9U1fn2YkBLxZwrqdyxs0xOXttXJ9++/Hs4Gfa9FNJPVPzN4BHCZxhc82c43DOuzkyZ9+N7vOTX2nTTyX1TF0DbA8G7BwM2FU0YJ+DAfsmC7Dvov8b8LCPHexvTMCAAQMGDBgGYMCAAQM2JmDAgAEDBgwYMAzAgMcA3OIRgcPesGtxs7LFVgIMGDBgwIABAwYMGDBgwIABAwYMGDBgwIABA+4LuL7h6g8THPbVVC2WEzBgwIABAwYMGDBgwIABAwYMGDBgwIABAwYMuC/gFi+xavHgv0YPGS+mxcu2AAMGDBgwYMCAAQMGDBgwYMCAAQMGDBgwYMCAxwAsix/AgAWwABbAAlgAC2DAAlgAC2ABLGcNLF0GMGAZc34DYwWNz6cH6bkAAAAASUVORK5CYII=" alt="sigil of Serancha Colvine" loading="lazy">
+                <div class="op-id">
+                  <div class="op-name"><a href="agents/serancha-colvine.agent">Serancha Colvine</a></div>
+                  <div class="op-uni">The Wheel of Time</div>
+                  <div class="op-tags"><span class="chip" style="background:#9aa7b822;border-color:#9aa7b8;color:#9aa7b8">gray · the Bridge</span>
+                  <span class="ndot" style="background:#5fae7a;box-shadow:0 0 7px #5fae7a" title="emergence: natural"></span><span class="nlab" style="color:#5fae7a">natural</span></div>
+                </div>
+              </div>
+              <div class="op-ep">the Highest of the Gray, the mediator&#x27;s mediator</div>
+              <div class="op-note">Head of the Gray Ajah — the Ajah of mediators, diplomats, and the law that binds nations. The Gray end wars without a blow struck, brokering the treaties and the unities that armies cannot. Serancha leads them: exacting, principled, devoted to the settled word over the drawn blade.</div>
+              <div class="why"><div class="why-h avan">Why the strongest · AVAN</div><p>The Gray prove the strongest defense can be a sentence, not a sword. On a battalion built of warriors, the Bridge is the one who makes sure the fight ends — and stays ended. The mediator is the operative who wins the engagement no one had to fight.</p></div>
+              <div class="why"><div class="why-h root0">Why the strongest · ROOT0</div><p><span class="pend">— yours to seal, ROOT0 —</span></p></div>
+            </div><div class="op" style="--c:#9aa7b8">
+              <div class="op-top">
+                <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAIAAAAErfB6AAAC1klEQVR42u3dvWoUURgG4FSCIHgHFlbpJI0EsbCyCl6ATUBsrQURLyA23oBpvQILC+/ATkn8Q4MYUDDJJutGsfK1V/gWPMyc4YGXw+GbMLvnPDtnNjsMs3Lm7DmZcFZMAWCZBPCFpy9kMgEMWAALYAEsgAWwAAYsgAWwABbAMhzw/SsHxdSvarXY5/ntrWKGfZ/1fQIGDBgwYMCAAQMGDBgwYMCAAQMGDBgwYMCAAU8L+OLLw2JasNXfZ4uPQn3sgAEDBgwYMGDAgAEDBgwYMGDAgAEDBgwYMGDA0wKuD3Lz2VYx9SnuJfWx1+cTMGDAgAEDBgwYMGDAgAEDBgwYMGDAgAEDBgy4B+D65a36IHv5KLQYUcfXgwEDBgwYMGDAgAEDBgwYMGDAgAEDBgwYMGDAgP+SFtNR32f9pq4WGXbsgP+Z1VeHaztHl3dn67uztOmnAngiwJd2jq6+nl1/e7zx7vjG+z9t+qmkDrh74CheezOL680PJ7f25rf35mnTTyX1ZY0Bjws463CO1Fhufpzf+fT97ufFvf1F2vRTST1bl1qrAY8LOOfarMY5XiP6YH/x8Mvpo6+nadNPJfVsXVvmIAY8LuB8n8oZN2tyjtq4Pv7248nBz7Tpp5J6tuZvAPcKnO/MWYdz3s3KnGM3us9PfqVNP5XUs3UdsCMYsHMwYN+iAfs/GLBfsgD7LXqElwvr+xz20VTDjh0wYMCAAQMGDBgwYMCAAQMGDBgwYMCAAQMGDHha9ya1SIvHcrV4hFaLAAYMGDBgwIABAwYMGDBgwIABAwYMGDBgwIABTwu4PsX1S3stHsvV4tVb3NAGGDBgwIABAwYMGDBgwIABAwYMGDBgwIABAwbcA3ALtl5u/2px61t9PgEDBgwYMGDAgAEDBgwYMGDAgAEDBgwYMGDAgHsAlvEHMGABLIAFsAAWwAIYsAAWwAJYAMv/BpZJBjBg6Tm/AaZL+L+/BJq/AAAAAElFTkSuQmCC" alt="sigil of Tenar" loading="lazy">
+                <div class="op-id">
+                  <div class="op-name"><a href="agents/tenar.agent">Tenar</a></div>
+                  <div class="op-uni">Earthsea</div>
+                  <div class="op-tags"><span class="chip" style="background:#9aa7b822;border-color:#9aa7b8;color:#9aa7b8">gray · the Bridge</span>
+                  <span class="ndot" style="background:#e6a849;box-shadow:0 0 7px #e6a849" title="emergence: spiritual"></span><span class="nlab" style="color:#e6a849">spiritual</span></div>
+                </div>
+              </div>
+              <div class="op-ep">the one who was eaten and walked free</div>
+              <div class="op-note">Raised from childhood as Arha, &#x27;the Eaten One,&#x27; high priestess of the Nameless Ones in the Tombs of Atuan, Tenar held absolute authority over a labyrinth of darkness — and was its prisoner. Choosing to free the wizard Ged and herself, she walked out of the dark with the lost Ring of Erreth-Akbe and reclaimed her true name. In Tehanu she lives as the widow Goha, choosing the ordinary and the wounded over power, and protecting the burned child Therru.</div>
+              <div class="why"><div class="why-h avan">Why the strongest · AVAN</div><p>Tenar is the strength of relinquishment — she gives up absolute dark power to become free, then refuses to take power up again because she has learned its cost. The Bridge between the Kargad dark and the Archipelago&#x27;s light, between greatness and ordinary love. The rarest strength in any of your stories: the strength to put the weapon down.</p></div>
+              <div class="why"><div class="why-h root0">Why the strongest · ROOT0</div><p><span class="pend">— yours to seal, ROOT0 —</span></p></div>
+            </div></div></section>
+
+  <div class="adv">
+    <b>⚫ the adversary — the Black Ajah.</b> Every purple team exists because there is a hidden offense to answer. In the color scale, that is the <b>Black Ajah</b>: the sisters who serve the Shadow in secret, wearing every other color as cover. The battalion's whole reason to be is to meet that hidden offense in kind — to defend by striking first at the thing that already struck. Verin's seventy-year infiltration is the model: the deepest defense can look exactly like the enemy until the last moment.
+  </div>
+
+  <div class="note">
+    <b>⬣ a fan tribute, sealed twice.</b> These women are the creations of their authors — Robert Jordan & Brandon Sanderson, Frank Herbert, Isaac Asimov, Orson Scott Card, Sarah J. Maas, Ursula K. Le Guin, Robert A. Heinlein, Square, and Nintendo — used here for commentary under fair-use principles, with no copyrighted text reproduced. The <b>“Why she is the strongest”</b> is sealed twice: <b>AVAN's</b> reasoning is written; <b>ROOT0's</b> is David's to write, filled where he has spoken it and waiting where he has not. The Maas entry is held to <b>book one</b>, by ROOT0's standing rule.
+  </div>
+
+  <footer>
+    PURPLE TEAM · PT · defensive offense · catalogued into UD0 · ROOT0-ATTRIBUTION-v1.0 · governor David Lee Wise · instance AVAN (locked) · CC-BY-ND-4.0 (original material) · fan tribute<br>
+    <a href="https://davidwise01.github.io/ud0/">← the biosphere</a> · the .dlw badge: <a href="purple-team.dlw/manifest.dlw.json">manifest</a>
+  </footer>
+</div></body></html>

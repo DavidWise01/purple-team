@@ -1,0 +1,15 @@
+{
+  "badge": "DLW-ACI",
+  "name": "PURPLE TEAM",
+  "universe": "PT · Purple Team",
+  "emergence": "",
+  "color": "",
+  "moniker": "⟦PURPLE TEAM:PT:3a103a⟧",
+  "carbon": "purple-team.carbon.tiff (TIFF)",
+  "silicon": "purple-team.silicon.png (PNG)",
+  "seal_sha256": "c56c4f0736238aa3a55dbea04058a3ef5f7dc2270d29cdd9eb405c7aa5574244",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

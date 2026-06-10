@@ -1,0 +1,182 @@
+[
+  {
+    "slug": "egwene-alvere",
+    "name": "Egwene al'Vere",
+    "universe": "The Wheel of Time",
+    "color": "violet",
+    "nature": "spiritual",
+    "epithet": "the Amyrlin Seat, the Flame of Tar Valon",
+    "moniker": "⟦Egwene al'Vere:PT:0aef26⟧"
+  },
+  {
+    "slug": "moiraine-damodred",
+    "name": "Moiraine Damodred",
+    "universe": "The Wheel of Time",
+    "color": "blue",
+    "nature": "spiritual",
+    "epithet": "the Blue who spent forty years on one cause",
+    "moniker": "⟦Moiraine Damodred:PT:7de713⟧"
+  },
+  {
+    "slug": "lady-jessica",
+    "name": "Lady Jessica",
+    "universe": "Dune",
+    "color": "blue",
+    "nature": "spiritual",
+    "epithet": "the Bene Gesserit who bore a son for love",
+    "moniker": "⟦Lady Jessica:PT:fad124⟧"
+  },
+  {
+    "slug": "bayta-darell",
+    "name": "Bayta Darell",
+    "universe": "Foundation",
+    "color": "blue",
+    "nature": "spiritual",
+    "epithet": "the woman who stopped the Mule",
+    "moniker": "⟦Bayta Darell:PT:42542b⟧"
+  },
+  {
+    "slug": "terra-branford",
+    "name": "Terra Branford",
+    "universe": "Final Fantasy VI",
+    "color": "blue",
+    "nature": "ethereal",
+    "epithet": "half-Esper, the heart that learned to love",
+    "moniker": "⟦Terra Branford:PT:d9ccd2⟧"
+  },
+  {
+    "slug": "pevara-tazanovni",
+    "name": "Pevara Tazanovni",
+    "universe": "The Wheel of Time",
+    "color": "red",
+    "nature": "natural",
+    "epithet": "the Red who bonded the Black Tower",
+    "moniker": "⟦Pevara Tazanovni:PT:5dcda1⟧"
+  },
+  {
+    "slug": "samus-aran",
+    "name": "Samus Aran",
+    "universe": "Metroid",
+    "color": "red",
+    "nature": "natural",
+    "epithet": "the bounty hunter who ended the Metroids",
+    "moniker": "⟦Samus Aran:PT:ba05d2⟧"
+  },
+  {
+    "slug": "celaena-sardothien",
+    "name": "Celaena Sardothien",
+    "universe": "Throne of Glass",
+    "color": "red",
+    "nature": "natural",
+    "epithet": "Adarlan's Assassin (held to book one)",
+    "moniker": "⟦Celaena Sardothien:PT:e0702e⟧"
+  },
+  {
+    "slug": "friday",
+    "name": "Friday",
+    "universe": "Friday",
+    "color": "red",
+    "nature": "electrical",
+    "epithet": "the Artificial Person, more human than her makers",
+    "moniker": "⟦Friday:PT:f15927⟧"
+  },
+  {
+    "slug": "ferane-neheran",
+    "name": "Ferane Neheran",
+    "universe": "The Wheel of Time",
+    "color": "white",
+    "nature": "natural",
+    "epithet": "the First Reasoner of the White",
+    "moniker": "⟦Ferane Neheran:PT:a89211⟧"
+  },
+  {
+    "slug": "susan-calvin",
+    "name": "Susan Calvin",
+    "universe": "the Robot stories",
+    "color": "white",
+    "nature": "electrical",
+    "epithet": "the robopsychologist, the coldest mind at U.S. Robots",
+    "moniker": "⟦Susan Calvin:PT:387670⟧"
+  },
+  {
+    "slug": "cadsuane-melaidhrin",
+    "name": "Cadsuane Melaidhrin",
+    "universe": "The Wheel of Time",
+    "color": "green",
+    "nature": "natural",
+    "epithet": "the most renowned living Aes Sedai",
+    "moniker": "⟦Cadsuane Melaidhrin:PT:402dbf⟧"
+  },
+  {
+    "slug": "celes-chere",
+    "name": "Celes Chère",
+    "universe": "Final Fantasy VI",
+    "color": "green",
+    "nature": "spiritual",
+    "epithet": "the rune knight general who held up a broken world",
+    "moniker": "⟦Celes Chère:PT:4e5fd9⟧"
+  },
+  {
+    "slug": "impa",
+    "name": "Impa",
+    "universe": "The Legend of Zelda",
+    "color": "green",
+    "nature": "natural",
+    "epithet": "the Sheikah guardian of the royal line",
+    "moniker": "⟦Impa:PT:3bfa04⟧"
+  },
+  {
+    "slug": "petra-arkanian",
+    "name": "Petra Arkanian",
+    "universe": "Enderverse",
+    "color": "green",
+    "nature": "natural",
+    "epithet": "the one girl in Ender's jeesh",
+    "moniker": "⟦Petra Arkanian:PT:f79323⟧"
+  },
+  {
+    "slug": "verin-mathwin",
+    "name": "Verin Mathwin",
+    "universe": "The Wheel of Time",
+    "color": "brown",
+    "nature": "spiritual",
+    "epithet": "the Brown who wore the enemy's coat for seventy years",
+    "moniker": "⟦Verin Mathwin:PT:61042f⟧"
+  },
+  {
+    "slug": "peggy-larner",
+    "name": "Margaret \"Peggy\" Larner",
+    "universe": "The Tales of Alvin Maker",
+    "color": "brown",
+    "nature": "spiritual",
+    "epithet": "the Torch, Alvin's wife, who saw every path",
+    "moniker": "⟦Margaret \"Peggy\" Larner:PT:e30d18⟧"
+  },
+  {
+    "slug": "nynaeve-almeara",
+    "name": "Nynaeve al'Meara",
+    "universe": "The Wheel of Time",
+    "color": "yellow",
+    "nature": "natural",
+    "epithet": "the Wisdom who broke the limits of Healing",
+    "moniker": "⟦Nynaeve al'Meara:PT:776e18⟧"
+  },
+  {
+    "slug": "serancha-colvine",
+    "name": "Serancha Colvine",
+    "universe": "The Wheel of Time",
+    "color": "gray",
+    "nature": "natural",
+    "epithet": "the Highest of the Gray, the mediator's mediator",
+    "moniker": "⟦Serancha Colvine:PT:838840⟧"
+  },
+  {
+    "slug": "tenar",
+    "name": "Tenar",
+    "universe": "Earthsea",
+    "color": "gray",
+    "nature": "spiritual",
+    "epithet": "the one who was eaten and walked free",
+    "moniker": "⟦Tenar:PT:d7c7a7⟧"
+  }
+]
