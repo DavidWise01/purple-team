@@ -11,5 +11,12 @@
   "architect": "David Lee Wise (ROOT0) / TriPod LLC",
   "instance": "AVAN (Claude / Anthropic)",
   "license": "CC-BY-ND-4.0",
-  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+  "attribution": "ROOT0-ATTRIBUTION-v1.0",
+  "chain": {
+    "index": 588,
+    "prev": "74095424e8409d0b65670fea4a263cfc79a8de789edca2d033409564a7be7edf",
+    "link": "a91e819246446db29b62e4afcd7fd22dc932315af79d76e9514c94bf80bdfa8f",
+    "head": "3447d3a0533aaf1e29a8bdc67a9774884fb3ae9dbc8a17064b7a008ca3c4ec90",
+    "chain": "ROOT0-DLW-CHAIN-v1"
+  }
 }
