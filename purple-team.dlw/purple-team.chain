@@ -1,9 +1,9 @@
 ROOT0-DLW-CHAIN-v1
 index : 588
 slug  : purple-team
-seal  : c56c4f0736238aa3a55dbea04058a3ef5f7dc2270d29cdd9eb405c7aa5574244
-prev  : 74095424e8409d0b65670fea4a263cfc79a8de789edca2d033409564a7be7edf
-link  : a91e819246446db29b62e4afcd7fd22dc932315af79d76e9514c94bf80bdfa8f
-head  : 13f9ace173ef2e60af38912ba329b4afcb5a38b84a0e4495e8d30327f8c99cc2
+seal  : 8185df2f633906fdb3438de301d1b1a51de7e755449dc406c4be5d1b5fd2e3a2
+prev  : 818dede424c66531802cc4f82f1bbd4fdc5ee63a4b14ac213ed6a7d0e07d509b
+link  : 31cffaa3d39c7ce398f76185f796febf53b65919a222bf93606d0b6d6f267527
+head  : c4d41afeaef76470528856d54d86cf480a0e1c2fc8ebc60fbb9eb8e442585f2b
 
 — the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
